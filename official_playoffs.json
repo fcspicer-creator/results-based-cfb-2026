@@ -1,7 +1,7 @@
 {
   "fbs": {
     "mode": "projected",
-    "checked_at": "2026-11-29T15:26:21.717535+00:00"
+    "checked_at": "2026-11-29T17:42:48.445559+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -576,7 +576,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-11-29T15:26:21.717535+00:00",
-    "checked_at": "2026-11-29T15:26:21.717535+00:00"
+    "updated_at": "2026-11-29T17:42:48.445559+00:00",
+    "checked_at": "2026-11-29T17:42:48.445559+00:00"
   }
 }

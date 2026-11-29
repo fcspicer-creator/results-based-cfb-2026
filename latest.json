@@ -4,18 +4,18 @@
     "games": 127,
     "fcs_wins": 6,
     "fbs_wins": 121,
-    "log_odds_shift": -2.9119293811808182,
+    "log_odds_shift": -2.9105362120028477,
     "smoothing_games": 2,
-    "fitted_fcs_wins": 6.89686601615564
+    "fitted_fcs_wins": 6.896729657205504
   },
   "fcs_team_count": 128,
   "fcs_games_count": 855,
-  "all_d1_games_count": 1618,
+  "all_d1_games_count": 1619,
   "non_d1_games_count": 69,
   "season": 2026,
-  "generated_at": "2026-11-29T15:25:59.400611+00:00",
-  "latest_game": "2026-11-29T03:00:00+00:00",
-  "games_count": 890,
+  "generated_at": "2026-11-29T17:42:33.950696+00:00",
+  "latest_game": "2026-11-29T04:00:00+00:00",
+  "games_count": 891,
   "team_count": 138,
   "postseason_2025_games": 46,
   "week": 13,
@@ -62,7 +62,7 @@
   "rank_history": {
     "current": {
       "period": "2026-11-29",
-      "generated_at": "2026-11-29T15:25:59.400611+00:00",
+      "generated_at": "2026-11-29T17:42:33.950696+00:00",
       "fbs": {
         "Utah": 1,
         "Georgia": 2,
@@ -86,8 +86,8 @@
         "North Dakota State": 20,
         "Florida": 21,
         "Oklahoma": 22,
-        "Oregon": 23,
-        "Arizona": 24,
+        "Arizona": 23,
+        "Oregon": 24,
         "Ohio State": 25,
         "Ole Miss": 26,
         "Kentucky": 27,
@@ -132,16 +132,16 @@
         "Minnesota": 66,
         "Illinois": 67,
         "North Carolina": 68,
-        "South Alabama": 69,
-        "Wyoming": 70,
+        "Wyoming": 69,
+        "South Alabama": 70,
         "UConn": 71,
         "South Florida": 72,
         "Army": 73,
         "Arizona State": 74,
         "UCF": 75,
         "East Carolina": 76,
-        "Mississippi State": 77,
-        "Middle Tennessee": 78,
+        "Middle Tennessee": 77,
+        "Mississippi State": 78,
         "Marshall": 79,
         "San Diego State": 80,
         "Pittsburgh": 81,
@@ -184,8 +184,8 @@
         "Southern Miss": 118,
         "Colorado State": 119,
         "Troy": 120,
-        "Rutgers": 121,
-        "Hawai'i": 122,
+        "Hawai'i": 121,
+        "Rutgers": 122,
         "Missouri State": 123,
         "Washington State": 124,
         "Bowling Green": 125,
@@ -196,8 +196,8 @@
         "Rice": 130,
         "Kent State": 131,
         "Akron": 132,
-        "Sacramento State": 133,
-        "UL Monroe": 134,
+        "UL Monroe": 133,
+        "Sacramento State": 134,
         "UTEP": 135,
         "Northern Illinois": 136,
         "Charlotte": 137,
@@ -277,8 +277,8 @@
         "Marist": 71,
         "Sacred Heart": 72,
         "Valparaiso": 73,
-        "Houston Christian": 74,
-        "Alcorn State": 75,
+        "Alcorn State": 74,
+        "Houston Christian": 75,
         "Grambling": 76,
         "Elon": 77,
         "Delaware State": 78,
@@ -701,9 +701,9 @@
         }
       },
       "independent": false,
-      "average_resume": 19.08150454352582,
-      "network_score": 102.8911449877623,
-      "opponent_network_score": 61.344942695585736,
+      "average_resume": 18.9969412480565,
+      "network_score": 102.90904650727602,
+      "opponent_network_score": 61.36359011174587,
       "games": 48,
       "rank": 1
     },
@@ -793,9 +793,9 @@
         }
       },
       "independent": false,
-      "average_resume": 10.804500916531508,
-      "network_score": 91.23023902334458,
-      "opponent_network_score": 63.12765528346843,
+      "average_resume": 10.709533253516886,
+      "network_score": 91.14815119919383,
+      "opponent_network_score": 63.04252716953434,
       "games": 54,
       "rank": 2
     },
@@ -905,9 +905,9 @@
         }
       },
       "independent": false,
-      "average_resume": 10.178241294718529,
-      "network_score": 91.03459754614329,
-      "opponent_network_score": 59.411039110565945,
+      "average_resume": 10.137888609998972,
+      "network_score": 91.04892481149882,
+      "opponent_network_score": 59.42596334531128,
       "games": 48,
       "rank": 3
     },
@@ -1017,9 +1017,9 @@
         }
       },
       "independent": false,
-      "average_resume": 3.2321412450639433,
-      "network_score": 84.04661842039827,
-      "opponent_network_score": 69.19114050684108,
+      "average_resume": 3.204777149213306,
+      "network_score": 84.0310988655529,
+      "opponent_network_score": 69.17506668217979,
       "games": 56,
       "rank": 4
     },
@@ -1114,9 +1114,9 @@
         }
       },
       "independent": false,
-      "average_resume": -6.397854887522958,
-      "network_score": 62.697904144470705,
-      "opponent_network_score": 61.31634503871035,
+      "average_resume": -6.440022844751972,
+      "network_score": 62.71359281418929,
+      "opponent_network_score": 61.33261477027039,
       "games": 54,
       "rank": 5
     },
@@ -1186,11 +1186,103 @@
         }
       },
       "independent": false,
-      "average_resume": -5.5687474894251245,
-      "network_score": 62.30346339518357,
-      "opponent_network_score": 66.19742985738255,
+      "average_resume": -5.620107525584791,
+      "network_score": 62.326670671642404,
+      "opponent_network_score": 66.22208758862007,
       "games": 32,
       "rank": 6
+    },
+    {
+      "conference": "Mountain West",
+      "division": "FBS",
+      "teams": 10,
+      "wins": 19,
+      "losses": 20,
+      "non_d1_wins": 0,
+      "non_d1_losses": 0,
+      "head_to_head": {
+        "Mid-American": {
+          "wins": 5,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "NEC": {
+          "wins": 2,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "SEC": {
+          "wins": 0,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "Conference USA": {
+          "wins": 4,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Patriot": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "American Athletic": {
+          "wins": 2,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "FBS Independents": {
+          "wins": 1,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "ACC": {
+          "wins": 1,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Pac-12": {
+          "wins": 0,
+          "losses": 3,
+          "counts_for_network": true
+        },
+        "Big Sky": {
+          "wins": 2,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Big Ten": {
+          "wins": 0,
+          "losses": 4,
+          "counts_for_network": true
+        },
+        "Big 12": {
+          "wins": 0,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "SWAC": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "MVFC": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Sun Belt": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        }
+      },
+      "independent": false,
+      "average_resume": -7.844466927017668,
+      "network_score": 58.643245617648454,
+      "opponent_network_score": 60.36854026470736,
+      "games": 39,
+      "rank": 7
     },
     {
       "conference": "Sun Belt",
@@ -1293,102 +1385,10 @@
         }
       },
       "independent": false,
-      "average_resume": -11.275002340401443,
-      "network_score": 58.53003410660394,
-      "opponent_network_score": 60.6203924675541,
+      "average_resume": -11.308323750629649,
+      "network_score": 58.54245589130392,
+      "opponent_network_score": 60.63325788742191,
       "games": 56,
-      "rank": 7
-    },
-    {
-      "conference": "Mountain West",
-      "division": "FBS",
-      "teams": 10,
-      "wins": 18,
-      "losses": 20,
-      "non_d1_wins": 0,
-      "non_d1_losses": 0,
-      "head_to_head": {
-        "Mid-American": {
-          "wins": 4,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "NEC": {
-          "wins": 2,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "SEC": {
-          "wins": 0,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "Conference USA": {
-          "wins": 4,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Patriot": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "American Athletic": {
-          "wins": 2,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "FBS Independents": {
-          "wins": 1,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "ACC": {
-          "wins": 1,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Pac-12": {
-          "wins": 0,
-          "losses": 3,
-          "counts_for_network": true
-        },
-        "Big Sky": {
-          "wins": 2,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Big Ten": {
-          "wins": 0,
-          "losses": 4,
-          "counts_for_network": true
-        },
-        "Big 12": {
-          "wins": 0,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "SWAC": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "MVFC": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Sun Belt": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        }
-      },
-      "independent": false,
-      "average_resume": -8.080249087097878,
-      "network_score": 57.679526112818216,
-      "opponent_network_score": 60.71529064507178,
-      "games": 38,
       "rank": 8
     },
     {
@@ -1432,113 +1432,11 @@
         }
       },
       "independent": false,
-      "average_resume": -21.32732858604727,
-      "network_score": 52.457450855208684,
-      "opponent_network_score": 30.654046923625373,
+      "average_resume": -21.32571342457492,
+      "network_score": 52.404852074063925,
+      "opponent_network_score": 30.597240239989016,
       "games": 25,
       "rank": 9
-    },
-    {
-      "conference": "Mid-American",
-      "division": "FBS",
-      "teams": 13,
-      "wins": 21,
-      "losses": 30,
-      "non_d1_wins": 0,
-      "non_d1_losses": 0,
-      "head_to_head": {
-        "Big Ten": {
-          "wins": 1,
-          "losses": 11,
-          "counts_for_network": true
-        },
-        "NEC": {
-          "wins": 5,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "American Athletic": {
-          "wins": 2,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "Pac-12": {
-          "wins": 1,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "Coastal Athletic": {
-          "wins": 4,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "Conference USA": {
-          "wins": 1,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "ACC": {
-          "wins": 0,
-          "losses": 3,
-          "counts_for_network": true
-        },
-        "Patriot": {
-          "wins": 2,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "Big 12": {
-          "wins": 0,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "FBS Independents": {
-          "wins": 1,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Sun Belt": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Mountain West": {
-          "wins": 1,
-          "losses": 4,
-          "counts_for_network": true
-        },
-        "OVC": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "UAC": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "SEC": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "Southern": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "SWAC": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        }
-      },
-      "independent": false,
-      "average_resume": -15.111118692553326,
-      "network_score": 51.251220540884205,
-      "opponent_network_score": 60.12381742484044,
-      "games": 51,
-      "rank": 10
     },
     {
       "conference": "MVFC",
@@ -1616,10 +1514,112 @@
         }
       },
       "independent": false,
-      "average_resume": -25.484135039643466,
-      "network_score": 50.95358641499499,
-      "opponent_network_score": 41.008077067280404,
+      "average_resume": -25.491208076922973,
+      "network_score": 50.96914165943679,
+      "opponent_network_score": 41.0245211828332,
       "games": 35,
+      "rank": 10
+    },
+    {
+      "conference": "Mid-American",
+      "division": "FBS",
+      "teams": 13,
+      "wins": 21,
+      "losses": 31,
+      "non_d1_wins": 0,
+      "non_d1_losses": 0,
+      "head_to_head": {
+        "Big Ten": {
+          "wins": 1,
+          "losses": 11,
+          "counts_for_network": true
+        },
+        "NEC": {
+          "wins": 5,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "American Athletic": {
+          "wins": 2,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "Pac-12": {
+          "wins": 1,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "Coastal Athletic": {
+          "wins": 4,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "Conference USA": {
+          "wins": 1,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "ACC": {
+          "wins": 0,
+          "losses": 3,
+          "counts_for_network": true
+        },
+        "Patriot": {
+          "wins": 2,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "Big 12": {
+          "wins": 0,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "FBS Independents": {
+          "wins": 1,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Sun Belt": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Mountain West": {
+          "wins": 1,
+          "losses": 5,
+          "counts_for_network": true
+        },
+        "OVC": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "UAC": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "SEC": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "Southern": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "SWAC": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        }
+      },
+      "independent": false,
+      "average_resume": -15.67072858849711,
+      "network_score": 50.52593255326167,
+      "opponent_network_score": 60.16154534377173,
+      "games": 52,
       "rank": 11
     },
     {
@@ -1703,9 +1703,9 @@
         }
       },
       "independent": false,
-      "average_resume": -15.656905566957368,
-      "network_score": 49.33999700808723,
-      "opponent_network_score": 59.30699685849159,
+      "average_resume": -15.653895901297966,
+      "network_score": 49.39979695124759,
+      "opponent_network_score": 59.369786798809976,
       "games": 40,
       "rank": 12
     },
@@ -1800,9 +1800,9 @@
         }
       },
       "independent": false,
-      "average_resume": -28.360263692488623,
-      "network_score": 40.945988102627425,
-      "opponent_network_score": 40.44298744166228,
+      "average_resume": -28.355685148574306,
+      "network_score": 40.9245599425232,
+      "opponent_network_score": 40.42036882821895,
       "games": 36,
       "rank": 13
     },
@@ -1887,9 +1887,9 @@
         }
       },
       "independent": false,
-      "average_resume": -32.022889314443596,
-      "network_score": 40.62948752815807,
-      "opponent_network_score": 45.66445905750018,
+      "average_resume": -32.027793181034276,
+      "network_score": 40.70448359168786,
+      "opponent_network_score": 45.74362156900386,
       "games": 36,
       "rank": 14
     },
@@ -1979,9 +1979,9 @@
         }
       },
       "independent": false,
-      "average_resume": -35.21114269130073,
-      "network_score": 39.914666621023784,
-      "opponent_network_score": 51.53167562756561,
+      "average_resume": -35.2146395036922,
+      "network_score": 39.88412266111677,
+      "opponent_network_score": 51.499480642798744,
       "games": 37,
       "rank": 15
     },
@@ -2051,9 +2051,9 @@
         }
       },
       "independent": false,
-      "average_resume": -35.699178084758806,
-      "network_score": 37.103117503128146,
-      "opponent_network_score": 49.57665867000337,
+      "average_resume": -35.695567017968884,
+      "network_score": 37.055646818243794,
+      "opponent_network_score": 49.52602327279339,
       "games": 30,
       "rank": 16
     },
@@ -2123,9 +2123,9 @@
         }
       },
       "independent": false,
-      "average_resume": -33.88350624390789,
-      "network_score": 34.16266869166014,
-      "opponent_network_score": 50.89568218699294,
+      "average_resume": -33.88832926774316,
+      "network_score": 34.17764600547543,
+      "opponent_network_score": 50.91185768591346,
       "games": 25,
       "rank": 17
     },
@@ -2210,9 +2210,9 @@
         }
       },
       "independent": false,
-      "average_resume": -32.825680271635115,
-      "network_score": 32.32031981377147,
-      "opponent_network_score": 38.824581620666706,
+      "average_resume": -32.82178606691127,
+      "network_score": 32.28178679675803,
+      "opponent_network_score": 38.783713269288825,
       "games": 33,
       "rank": 18
     },
@@ -2302,9 +2302,9 @@
         }
       },
       "independent": false,
-      "average_resume": -38.38090874941943,
-      "network_score": 29.397432140094516,
-      "opponent_network_score": 44.5733294256983,
+      "average_resume": -38.37743101225737,
+      "network_score": 29.313458696422607,
+      "opponent_network_score": 44.485997044279515,
       "games": 50,
       "rank": 19
     },
@@ -2409,9 +2409,9 @@
         }
       },
       "independent": false,
-      "average_resume": -40.225533162053786,
-      "network_score": 27.68788508673714,
-      "opponent_network_score": 47.56619482814438,
+      "average_resume": -40.225421733816795,
+      "network_score": 27.665212146848837,
+      "opponent_network_score": 47.54232857563036,
       "games": 38,
       "rank": 20
     },
@@ -2491,9 +2491,9 @@
         }
       },
       "independent": false,
-      "average_resume": -34.26564751291633,
-      "network_score": 24.916180495518493,
-      "opponent_network_score": 51.99252887014503,
+      "average_resume": -34.2612490504217,
+      "network_score": 24.920983881238246,
+      "opponent_network_score": 51.99773253800809,
       "games": 24,
       "rank": 21
     },
@@ -2568,9 +2568,9 @@
         }
       },
       "independent": false,
-      "average_resume": -38.65211804016094,
-      "network_score": 11.330903483833277,
-      "opponent_network_score": 38.23737576253994,
+      "average_resume": -38.649000332700545,
+      "network_score": 11.3372119966114,
+      "opponent_network_score": 38.24418895634031,
       "games": 25,
       "rank": 22
     },
@@ -2670,9 +2670,9 @@
         }
       },
       "independent": false,
-      "average_resume": -46.75020933431874,
-      "network_score": 8.091795938940274,
-      "opponent_network_score": 46.80307805299558,
+      "average_resume": -46.74971615870618,
+      "network_score": 8.038319065655582,
+      "opponent_network_score": 46.746455481282375,
       "games": 34,
       "rank": 23
     },
@@ -2727,9 +2727,9 @@
         }
       },
       "independent": true,
-      "average_resume": 24.85232402793492,
+      "average_resume": 24.82110711109384,
       "network_score": null,
-      "opponent_network_score": 72.79070527360271,
+      "opponent_network_score": 72.79385290871838,
       "games": 24,
       "rank": null
     },
@@ -2799,15 +2799,15 @@
         }
       },
       "independent": true,
-      "average_resume": -47.783752779417675,
+      "average_resume": -47.777652150846095,
       "network_score": null,
-      "opponent_network_score": 34.33779784536012,
+      "opponent_network_score": 34.30005351781982,
       "games": 19,
       "rank": null
     }
   ],
   "playoffs": {
-    "as_of": "2026-11-29T15:25:59.400611+00:00",
+    "as_of": "2026-11-29T17:42:33.950696+00:00",
     "rules_season": 2026,
     "fbs": {
       "field": [
@@ -2963,7 +2963,7 @@
         }
       ],
       "mode": "projected",
-      "checked_at": "2026-11-29T15:26:21.717535+00:00"
+      "checked_at": "2026-11-29T17:42:48.445559+00:00"
     },
     "fcs": {
       "mode": "official",
@@ -3538,8 +3538,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-11-29T15:26:21.717535+00:00",
-      "checked_at": "2026-11-29T15:26:21.717535+00:00",
+      "updated_at": "2026-11-29T17:42:48.445559+00:00",
+      "checked_at": "2026-11-29T17:42:48.445559+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -5450,7 +5450,7 @@
       }
     ]
   },
-  "recent_espn_checks": 0,
-  "refresh_mode": "frozen",
+  "recent_espn_checks": 79,
+  "refresh_mode": "live",
   "source_url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv"
 }

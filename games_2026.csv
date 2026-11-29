@@ -762,7 +762,7 @@ game_id,season,week,season_type,start_date,completed,neutral_site,home_team,home
 401860928,2026,13,regular,2026-11-29 02:30:00+00:00,True,False,Utah State,fbs,Pac-12,37.0,Texas State,fbs,Pac-12,31.0
 401856874,2026,13,regular,2026-11-29 02:30:00+00:00,True,False,Houston,fbs,Big 12,30.0,Baylor,fbs,Big 12,27.0
 401860927,2026,13,regular,2026-11-29 03:00:00+00:00,True,False,Fresno State,fbs,Pac-12,10.0,Oregon State,fbs,Pac-12,38.0
-401864547,2026,13,regular,2026-11-29 04:00:00+00:00,False,False,Hawai'i,fbs,Mountain West,,Sacramento State,fbs,Mid-American,
+401864547,2026,13,regular,2026-11-29 04:00:00+00:00,True,False,Hawai'i,fbs,Mountain West,16.0,Sacramento State,fbs,Mid-American,13.0
 401869535,2026,14,regular,2026-12-05 00:00:00+00:00,False,False,Liberty,fbs,Conference USA,,Jacksonville State,fbs,Conference USA,
 401869542,2026,14,regular,2026-12-05 01:00:00+00:00,False,False,Boise State,fbs,Pac-12,,San Diego State,fbs,Pac-12,
 401869533,2026,14,regular,2026-12-05 01:00:00+00:00,False,True,Utah,fbs,Big 12,,Texas Tech,fbs,Big 12,
