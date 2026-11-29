@@ -1,7 +1,7 @@
 {
   "fbs": {
     "mode": "projected",
-    "checked_at": "2026-11-24T14:59:13.555450+00:00"
+    "checked_at": "2026-11-29T15:26:21.717535+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -162,12 +162,12 @@
           "Harvard",
           "Monmouth"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Harvard",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          41,
+          34
         ]
       },
       {
@@ -180,12 +180,12 @@
           "Idaho State",
           "North Dakota"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "North Dakota",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          38,
+          41
         ]
       },
       {
@@ -198,12 +198,12 @@
           "UAlbany",
           "Lehigh"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Lehigh",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          14,
+          17
         ]
       },
       {
@@ -216,12 +216,12 @@
           "Austin Peay",
           "Illinois State"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Austin Peay",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          37,
+          30
         ]
       },
       {
@@ -234,12 +234,12 @@
           "Incarnate Word",
           "Montana"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Montana",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          32,
+          48
         ]
       },
       {
@@ -252,12 +252,12 @@
           "Long Island University",
           "Northern Arizona"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Northern Arizona",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          16,
+          49
         ]
       },
       {
@@ -270,12 +270,12 @@
           "Dayton",
           "Tennessee Tech"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Tennessee Tech",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          13,
+          31
         ]
       },
       {
@@ -288,12 +288,12 @@
           "Western Illinois",
           "Weber State"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Weber State",
+        "final": true,
         "date": "11/28/2026",
         "scores": [
-          null,
-          null
+          10,
+          48
         ]
       },
       {
@@ -304,7 +304,7 @@
         "next_slot": 0,
         "teams": [
           "Montana State",
-          null
+          "Harvard"
         ],
         "winner": null,
         "final": false,
@@ -322,7 +322,7 @@
         "next_slot": 1,
         "teams": [
           "Mercer",
-          null
+          "North Dakota"
         ],
         "winner": null,
         "final": false,
@@ -340,7 +340,7 @@
         "next_slot": 0,
         "teams": [
           "Stephen F. Austin",
-          null
+          "Lehigh"
         ],
         "winner": null,
         "final": false,
@@ -358,7 +358,7 @@
         "next_slot": 1,
         "teams": [
           "Lamar",
-          null
+          "Austin Peay"
         ],
         "winner": null,
         "final": false,
@@ -376,7 +376,7 @@
         "next_slot": 0,
         "teams": [
           "Tarleton State",
-          null
+          "Montana"
         ],
         "winner": null,
         "final": false,
@@ -394,7 +394,7 @@
         "next_slot": 1,
         "teams": [
           "South Dakota",
-          null
+          "Northern Arizona"
         ],
         "winner": null,
         "final": false,
@@ -412,7 +412,7 @@
         "next_slot": 0,
         "teams": [
           "Youngstown State",
-          null
+          "Tennessee Tech"
         ],
         "winner": null,
         "final": false,
@@ -576,7 +576,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-11-24T14:59:13.555450+00:00",
-    "checked_at": "2026-11-24T14:59:13.555450+00:00"
+    "updated_at": "2026-11-29T15:26:21.717535+00:00",
+    "checked_at": "2026-11-29T15:26:21.717535+00:00"
   }
 }

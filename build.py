@@ -60,6 +60,24 @@ def refresh(previous,now):
             for c in e['competitions'][0]['competitors']:
                 side=c['homeAway'];fresh.loc[gid,side+'_points']=int(c['score'])
             fresh.loc[gid,'completed']=True;reconciled.add(gid)
+    # A daily scoreboard can lag a completed game's individual summary.
+    pending=fresh[(~fresh.completed)&(fresh.start_date<now-timedelta(hours=12))]
+    for gid,r in pending.iterrows():
+        summary=json.loads(fetch(f'https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event={gid}'))
+        header=summary['header']; competition=header['competitions'][0]
+        if str(header['id'])!=str(gid) or int(header['season']['year'])!=SEASON:
+            raise ValueError(f'Summary identity mismatch: {gid}')
+        if not competition['status']['type']['completed']:continue
+        scores={}
+        for team in competition['competitors']:
+            side=team['homeAway']
+            if team['team']['location']!=r[side+'_team']:
+                raise ValueError(f'Summary team mismatch: {gid}')
+            scores[side]=int(team['score'])
+        if set(scores)!={'home','away'} or min(scores.values())<0 or scores['home']==scores['away']:
+            raise ValueError(f'Invalid summary final: {gid}')
+        for side,score in scores.items():fresh.loc[gid,side+'_points']=score
+        fresh.loc[gid,'completed']=True;reconciled.add(gid)
     fresh=fresh.reset_index()
     if len(model.completed(fresh))<len(model.completed(previous)):raise ValueError('Completed game coverage regressed')
     return fresh,len(reconciled)
