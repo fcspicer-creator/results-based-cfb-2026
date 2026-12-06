@@ -88,7 +88,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "12/19/2026",
         "scores": [
           null,
           null
@@ -106,7 +106,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "12/18/2026",
         "scores": [
           null,
           null
@@ -124,7 +124,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "12/19/2026",
         "scores": [
           null,
           null
@@ -142,7 +142,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "12/19/2026",
         "scores": [
           null,
           null
@@ -160,7 +160,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/01/2027",
         "scores": [
           null,
           null
@@ -178,7 +178,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/01/2027",
         "scores": [
           null,
           null
@@ -196,7 +196,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/01/2027",
         "scores": [
           null,
           null
@@ -214,7 +214,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "12/30/2026",
         "scores": [
           null,
           null
@@ -232,7 +232,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/14/2027",
         "scores": [
           null,
           null
@@ -250,7 +250,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/15/2027",
         "scores": [
           null,
           null
@@ -268,7 +268,7 @@
         ],
         "winner": null,
         "final": false,
-        "date": "",
+        "date": "01/25/2027",
         "scores": [
           null,
           null
@@ -283,8 +283,8 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
     "season": 2026,
-    "updated_at": "2026-12-06T17:43:47.730654+00:00",
-    "checked_at": "2026-12-06T17:43:47.730654+00:00"
+    "updated_at": "2026-12-06T23:30:18.672873+00:00",
+    "checked_at": "2026-12-06T23:30:18.672873+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -859,7 +859,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-06T17:43:47.730654+00:00",
-    "checked_at": "2026-12-06T17:43:47.730654+00:00"
+    "updated_at": "2026-12-06T23:30:18.672873+00:00",
+    "checked_at": "2026-12-06T23:30:18.672873+00:00"
   }
 }
