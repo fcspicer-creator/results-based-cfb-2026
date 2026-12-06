@@ -2963,7 +2963,7 @@
         }
       ],
       "mode": "projected",
-      "checked_at": "2026-11-29T17:42:48.445559+00:00"
+      "checked_at": "2026-12-06T15:34:56.158745+00:00"
     },
     "fcs": {
       "mode": "official",
@@ -3268,12 +3268,12 @@
             "Montana State",
             "Harvard"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Montana State",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            48,
+            19
           ]
         },
         {
@@ -3286,12 +3286,12 @@
             "Mercer",
             "North Dakota"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Mercer",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            55,
+            14
           ]
         },
         {
@@ -3304,12 +3304,12 @@
             "Stephen F. Austin",
             "Lehigh"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Stephen F. Austin",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            52,
+            7
           ]
         },
         {
@@ -3322,12 +3322,12 @@
             "Lamar",
             "Austin Peay"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Austin Peay",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            37,
+            43
           ]
         },
         {
@@ -3340,12 +3340,12 @@
             "Tarleton State",
             "Montana"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Tarleton State",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            49,
+            14
           ]
         },
         {
@@ -3358,12 +3358,12 @@
             "South Dakota",
             "Northern Arizona"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "South Dakota",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            35,
+            28
           ]
         },
         {
@@ -3376,12 +3376,12 @@
             "Youngstown State",
             "Tennessee Tech"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Youngstown State",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            38,
+            35
           ]
         },
         {
@@ -3394,12 +3394,12 @@
             "South Dakota State",
             "Weber State"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "South Dakota State",
+          "final": true,
           "date": "12/05/2026",
           "scores": [
-            null,
-            null
+            62,
+            27
           ]
         },
         {
@@ -3409,12 +3409,12 @@
           "next": 401,
           "next_slot": 0,
           "teams": [
-            null,
-            null
+            "Montana State",
+            "Mercer"
           ],
           "winner": null,
           "final": false,
-          "date": "",
+          "date": "12/11/2026",
           "scores": [
             null,
             null
@@ -3427,12 +3427,12 @@
           "next": 401,
           "next_slot": 1,
           "teams": [
-            null,
-            null
+            "Stephen F. Austin",
+            "Austin Peay"
           ],
           "winner": null,
           "final": false,
-          "date": "",
+          "date": "12/12/2026",
           "scores": [
             null,
             null
@@ -3445,12 +3445,12 @@
           "next": 402,
           "next_slot": 0,
           "teams": [
-            null,
-            null
+            "Tarleton State",
+            "South Dakota"
           ],
           "winner": null,
           "final": false,
-          "date": "",
+          "date": "12/12/2026",
           "scores": [
             null,
             null
@@ -3463,12 +3463,12 @@
           "next": 402,
           "next_slot": 1,
           "teams": [
-            null,
-            null
+            "Youngstown State",
+            "South Dakota State"
           ],
           "winner": null,
           "final": false,
-          "date": "",
+          "date": "12/12/2026",
           "scores": [
             null,
             null
@@ -3538,8 +3538,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-11-29T17:42:48.445559+00:00",
-      "checked_at": "2026-11-29T17:42:48.445559+00:00",
+      "updated_at": "2026-12-06T15:34:56.158745+00:00",
+      "checked_at": "2026-12-06T15:34:56.158745+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -3635,14 +3635,14 @@
             ]
           ],
           "winners": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
+            "Montana State",
+            "Mercer",
+            "Stephen F. Austin",
+            "Austin Peay",
+            "Tarleton State",
+            "South Dakota",
+            "Youngstown State",
+            "South Dakota State"
           ],
           "next_indices": [
             0,
@@ -3659,20 +3659,20 @@
           "name": "Quarterfinals",
           "games": [
             [
-              null,
-              null
+              "Montana State",
+              "Mercer"
             ],
             [
-              null,
-              null
+              "Stephen F. Austin",
+              "Austin Peay"
             ],
             [
-              null,
-              null
+              "Tarleton State",
+              "South Dakota"
             ],
             [
-              null,
-              null
+              "Youngstown State",
+              "South Dakota State"
             ]
           ],
           "winners": [
@@ -3726,7 +3726,7 @@
         }
       ],
       "champion": null,
-      "completed_games": 8
+      "completed_games": 16
     }
   },
   "team_logos": {
