@@ -1,7 +1,290 @@
 {
   "fbs": {
-    "mode": "projected",
-    "checked_at": "2026-12-06T15:34:56.158745+00:00"
+    "mode": "official",
+    "field": [
+      {
+        "team": "Georgia",
+        "seed": 1,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/g/georgia.70.png"
+      },
+      {
+        "team": "Utah",
+        "seed": 2,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/u/utah.70.png"
+      },
+      {
+        "team": "Notre Dame",
+        "seed": 3,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/n/notre-dame.70.png"
+      },
+      {
+        "team": "Wake Forest",
+        "seed": 4,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/w/wake-forest.70.png"
+      },
+      {
+        "team": "Texas",
+        "seed": 5,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/t/texas.70.png"
+      },
+      {
+        "team": "Tennessee",
+        "seed": 6,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/t/tennessee.70.png"
+      },
+      {
+        "team": "Miami",
+        "seed": 7,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/m/miami-fl.70.png"
+      },
+      {
+        "team": "BYU",
+        "seed": 8,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/b/byu.70.png"
+      },
+      {
+        "team": "Indiana",
+        "seed": 9,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/i/indiana.70.png"
+      },
+      {
+        "team": "Texas Tech",
+        "seed": 10,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/t/texas-tech.70.png"
+      },
+      {
+        "team": "Iowa",
+        "seed": 11,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/i/iowa.70.png"
+      },
+      {
+        "team": "Boise State",
+        "seed": 12,
+        "selection": "Committee selection",
+        "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/b/boise-st.70.png"
+      }
+    ],
+    "nodes": [
+      {
+        "id": 101,
+        "contest_id": 6677588,
+        "round": 1,
+        "next": 201,
+        "next_slot": 0,
+        "teams": [
+          "Boise State",
+          "Texas"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 104,
+        "contest_id": 6677591,
+        "round": 1,
+        "next": 202,
+        "next_slot": 1,
+        "teams": [
+          "Indiana",
+          "BYU"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 105,
+        "contest_id": 6677592,
+        "round": 1,
+        "next": 203,
+        "next_slot": 0,
+        "teams": [
+          "Iowa",
+          "Tennessee"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 108,
+        "contest_id": 6677595,
+        "round": 1,
+        "next": 204,
+        "next_slot": 1,
+        "teams": [
+          "Texas Tech",
+          "Miami"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 201,
+        "contest_id": 6677596,
+        "round": 2,
+        "next": 301,
+        "next_slot": 0,
+        "teams": [
+          null,
+          "Wake Forest"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 202,
+        "contest_id": 6677597,
+        "round": 2,
+        "next": 301,
+        "next_slot": 1,
+        "teams": [
+          "Georgia",
+          null
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 203,
+        "contest_id": 6677598,
+        "round": 2,
+        "next": 302,
+        "next_slot": 0,
+        "teams": [
+          null,
+          "Notre Dame"
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 204,
+        "contest_id": 6677599,
+        "round": 2,
+        "next": 302,
+        "next_slot": 1,
+        "teams": [
+          "Utah",
+          null
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 301,
+        "contest_id": 6677600,
+        "round": 3,
+        "next": 401,
+        "next_slot": 0,
+        "teams": [
+          null,
+          null
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 302,
+        "contest_id": 6677601,
+        "round": 3,
+        "next": 401,
+        "next_slot": 1,
+        "teams": [
+          null,
+          null
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": 401,
+        "contest_id": 6677602,
+        "round": 4,
+        "next": null,
+        "next_slot": 1,
+        "teams": [
+          null,
+          null
+        ],
+        "winner": null,
+        "final": false,
+        "date": "",
+        "scores": [
+          null,
+          null
+        ]
+      }
+    ],
+    "round_names": {
+      "1": "First Round",
+      "2": "Quarterfinals",
+      "3": "Semifinals",
+      "4": "Championship"
+    },
+    "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
+    "season": 2026,
+    "updated_at": "2026-12-06T17:43:47.730654+00:00",
+    "checked_at": "2026-12-06T17:43:47.730654+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -576,7 +859,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-06T15:34:56.158745+00:00",
-    "checked_at": "2026-12-06T15:34:56.158745+00:00"
+    "updated_at": "2026-12-06T17:43:47.730654+00:00",
+    "checked_at": "2026-12-06T17:43:47.730654+00:00"
   }
 }
