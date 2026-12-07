@@ -701,7 +701,7 @@
         }
       },
       "independent": false,
-      "average_resume": 19.04864421841541,
+      "average_resume": 19.048644218415415,
       "network_score": 103.27210304285583,
       "opponent_network_score": 61.74177400297486,
       "games": 48,
@@ -794,7 +794,7 @@
       },
       "independent": false,
       "average_resume": 10.959575621282646,
-      "network_score": 91.30567659176903,
+      "network_score": 91.30567659176904,
       "opponent_network_score": 63.20588683590862,
       "games": 54,
       "rank": 2
@@ -906,8 +906,8 @@
       },
       "independent": false,
       "average_resume": 10.452072108364309,
-      "network_score": 91.21880656960583,
-      "opponent_network_score": 59.60292351000608,
+      "network_score": 91.21880656960585,
+      "opponent_network_score": 59.60292351000609,
       "games": 48,
       "rank": 3
     },
@@ -1017,7 +1017,7 @@
         }
       },
       "independent": false,
-      "average_resume": 3.4639553389175757,
+      "average_resume": 3.463955338917581,
       "network_score": 84.00458413484138,
       "opponent_network_score": 69.1476049968,
       "games": 56,
@@ -1115,8 +1115,8 @@
       },
       "independent": false,
       "average_resume": -6.058364169194363,
-      "network_score": 62.884996686877834,
-      "opponent_network_score": 61.510366934539974,
+      "network_score": 62.88499668687781,
+      "opponent_network_score": 61.51036693453998,
       "games": 54,
       "rank": 5
     },
@@ -1186,8 +1186,8 @@
         }
       },
       "independent": false,
-      "average_resume": -5.1017140247050214,
-      "network_score": 62.36277045841591,
+      "average_resume": -5.101714024705018,
+      "network_score": 62.36277045841593,
       "opponent_network_score": 66.26044361206691,
       "games": 32,
       "rank": 6
@@ -1386,7 +1386,7 @@
       },
       "independent": false,
       "average_resume": -7.062617771931789,
-      "network_score": 58.63179644964782,
+      "network_score": 58.63179644964783,
       "opponent_network_score": 60.35650395988617,
       "games": 39,
       "rank": 8
@@ -1468,8 +1468,8 @@
       },
       "independent": false,
       "average_resume": -24.870551085588385,
-      "network_score": 52.56862888058976,
-      "opponent_network_score": 41.16189190010719,
+      "network_score": 52.56862888058977,
+      "opponent_network_score": 41.16189190010721,
       "games": 39,
       "rank": 9
     },
@@ -1570,8 +1570,8 @@
       },
       "independent": false,
       "average_resume": -15.334916017660314,
-      "network_score": 50.53196486062641,
-      "opponent_network_score": 60.16780966295819,
+      "network_score": 50.531964860626424,
+      "opponent_network_score": 60.167809662958206,
       "games": 52,
       "rank": 10
     },
@@ -1656,8 +1656,8 @@
         }
       },
       "independent": false,
-      "average_resume": -14.883837627148008,
-      "network_score": 49.70518745857626,
+      "average_resume": -14.883837627148006,
+      "network_score": 49.70518745857627,
       "opponent_network_score": 59.690446831505085,
       "games": 40,
       "rank": 11
@@ -1709,7 +1709,7 @@
       },
       "independent": false,
       "average_resume": -22.41077411592545,
-      "network_score": 48.82154193057243,
+      "network_score": 48.82154193057242,
       "opponent_network_score": 29.500122079078,
       "games": 26,
       "rank": 12
@@ -1806,8 +1806,8 @@
       },
       "independent": false,
       "average_resume": -27.583344410450653,
-      "network_score": 43.75755244367746,
-      "opponent_network_score": 40.79742362492366,
+      "network_score": 43.757552443677454,
+      "opponent_network_score": 40.79742362492364,
       "games": 38,
       "rank": 13
     },
@@ -1898,7 +1898,7 @@
       },
       "independent": false,
       "average_resume": -35.73444072239548,
-      "network_score": 40.91731301918431,
+      "network_score": 40.917313019184306,
       "opponent_network_score": 51.989995738116825,
       "games": 39,
       "rank": 14
@@ -1990,8 +1990,8 @@
       },
       "independent": false,
       "average_resume": -32.742168378286,
-      "network_score": 39.58696792331661,
-      "opponent_network_score": 46.56631631948244,
+      "network_score": 39.5869679233166,
+      "opponent_network_score": 46.566316319482446,
       "games": 40,
       "rank": 15
     },
@@ -2067,7 +2067,7 @@
       },
       "independent": false,
       "average_resume": -33.86791334210844,
-      "network_score": 35.003423609104914,
+      "network_score": 35.0034236091049,
       "opponent_network_score": 50.559232765334905,
       "games": 27,
       "rank": 16
@@ -2144,8 +2144,8 @@
       },
       "independent": false,
       "average_resume": -36.63795943617581,
-      "network_score": 34.25962325183184,
-      "opponent_network_score": 47.76024410678873,
+      "network_score": 34.25962325183183,
+      "opponent_network_score": 47.760244106788726,
       "games": 31,
       "rank": 17
     },
@@ -2323,8 +2323,8 @@
       },
       "independent": false,
       "average_resume": -38.55623421482819,
-      "network_score": 28.66240430974604,
-      "opponent_network_score": 43.8089004821359,
+      "network_score": 28.662404309746048,
+      "opponent_network_score": 43.80890048213589,
       "games": 50,
       "rank": 19
     },
@@ -2430,7 +2430,7 @@
       },
       "independent": false,
       "average_resume": -40.15914219288346,
-      "network_score": 28.45068921432727,
+      "network_score": 28.450689214327273,
       "opponent_network_score": 48.369146541397136,
       "games": 38,
       "rank": 20
@@ -2512,7 +2512,7 @@
       },
       "independent": false,
       "average_resume": -34.77304744513289,
-      "network_score": 25.331578413974317,
+      "network_score": 25.33157841397431,
       "opponent_network_score": 52.44254328180551,
       "games": 24,
       "rank": 21
@@ -2589,7 +2589,7 @@
       },
       "independent": false,
       "average_resume": -38.60991374160978,
-      "network_score": 11.495926292334735,
+      "network_score": 11.495926292334726,
       "opponent_network_score": 38.41560039572151,
       "games": 25,
       "rank": 22
@@ -2692,7 +2692,7 @@
       "independent": false,
       "average_resume": -46.44397785496648,
       "network_score": 7.916892359229001,
-      "opponent_network_score": 46.61788602741894,
+      "opponent_network_score": 46.61788602741895,
       "games": 34,
       "rank": 23
     },
@@ -2821,7 +2821,7 @@
       "independent": true,
       "average_resume": -47.92493474243176,
       "network_score": null,
-      "opponent_network_score": 34.02922349543815,
+      "opponent_network_score": 34.02922349543816,
       "games": 19,
       "rank": null
     }
