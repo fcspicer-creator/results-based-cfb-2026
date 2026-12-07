@@ -92,7 +92,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "DKR-Texas Memorial Stadium",
+          "city": "Austin, TX",
+          "host": "Texas",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874297"
+        }
       },
       {
         "id": 104,
@@ -110,7 +117,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "LaVell Edwards Stadium",
+          "city": "Provo, UT",
+          "host": "BYU",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874295"
+        }
       },
       {
         "id": 105,
@@ -128,7 +142,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Neyland Stadium",
+          "city": "Knoxville, TN",
+          "host": "Tennessee",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874296"
+        }
       },
       {
         "id": 108,
@@ -146,7 +167,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Hard Rock Stadium",
+          "city": "Miami Gardens, FL",
+          "host": "Miami",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874298"
+        }
       },
       {
         "id": 201,
@@ -164,7 +192,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Rose Bowl",
+          "stadium": "Rose Bowl",
+          "city": "Pasadena, CA",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874321"
+        }
       },
       {
         "id": 202,
@@ -182,7 +217,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Peach Bowl",
+          "stadium": "Mercedes-Benz Stadium",
+          "city": "Atlanta, GA",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874342"
+        }
       },
       {
         "id": 203,
@@ -200,7 +242,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Cotton Bowl",
+          "stadium": "AT&T Stadium",
+          "city": "Arlington, TX",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874320"
+        }
       },
       {
         "id": 204,
@@ -218,7 +267,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Fiesta Bowl",
+          "stadium": "State Farm Stadium",
+          "city": "Glendale, AZ",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874299"
+        }
       },
       {
         "id": 301,
@@ -236,7 +292,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Orange Bowl",
+          "stadium": "Hard Rock Stadium",
+          "city": "Miami Gardens, FL",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874300"
+        }
       },
       {
         "id": 302,
@@ -254,7 +317,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "Sugar Bowl",
+          "stadium": "Caesars Superdome",
+          "city": "New Orleans, LA",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874301"
+        }
       },
       {
         "id": 401,
@@ -272,7 +342,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Allegiant Stadium",
+          "city": "Las Vegas, NV",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
+        }
       }
     ],
     "round_names": {
@@ -283,8 +360,8 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
     "season": 2026,
-    "updated_at": "2026-12-06T23:30:18.672873+00:00",
-    "checked_at": "2026-12-06T23:30:18.672873+00:00"
+    "updated_at": "2026-12-07T15:47:26.181475+00:00",
+    "checked_at": "2026-12-07T15:47:26.181475+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -451,7 +528,14 @@
         "scores": [
           41,
           34
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Kessler Stadium",
+          "city": "West Long Branch, NJ",
+          "host": "Monmouth",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934095"
+        }
       },
       {
         "id": 104,
@@ -469,7 +553,14 @@
         "scores": [
           38,
           41
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Alerus Center",
+          "city": "Grand Forks, ND",
+          "host": "North Dakota",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934096"
+        }
       },
       {
         "id": 106,
@@ -487,7 +578,14 @@
         "scores": [
           14,
           17
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Goodman Stadium",
+          "city": "Bethlehem, PA",
+          "host": "Lehigh",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934097"
+        }
       },
       {
         "id": 108,
@@ -505,7 +603,14 @@
         "scores": [
           37,
           30
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Fortera Stadium",
+          "city": "Clarksville, TN",
+          "host": "Austin Peay",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934098"
+        }
       },
       {
         "id": 110,
@@ -523,7 +628,14 @@
         "scores": [
           32,
           48
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Washington-Grizzly Stadium",
+          "city": "Missoula, MT",
+          "host": "Montana",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934102"
+        }
       },
       {
         "id": 112,
@@ -541,7 +653,14 @@
         "scores": [
           16,
           49
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "J. Lawrence Walkup Skydome",
+          "city": "Flagstaff, AZ",
+          "host": "Northern Arizona",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934101"
+        }
       },
       {
         "id": 114,
@@ -559,7 +678,14 @@
         "scores": [
           13,
           31
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Tucker Stadium",
+          "city": "Cookeville, TN",
+          "host": "Tennessee Tech",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934100"
+        }
       },
       {
         "id": 116,
@@ -577,7 +703,14 @@
         "scores": [
           10,
           48
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Stewart Stadium",
+          "city": "Ogden, UT",
+          "host": "Weber State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934099"
+        }
       },
       {
         "id": 201,
@@ -595,7 +728,14 @@
         "scores": [
           48,
           19
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Bobcat Stadium (MT)",
+          "city": "Bozeman, MT",
+          "host": "Montana State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934105"
+        }
       },
       {
         "id": 202,
@@ -613,7 +753,14 @@
         "scores": [
           55,
           14
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Five Star Stadium",
+          "city": "Macon, GA",
+          "host": "Mercer",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934104"
+        }
       },
       {
         "id": 203,
@@ -631,7 +778,14 @@
         "scores": [
           52,
           7
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Homer Bryce Stadium",
+          "city": "Nacogdoches, TX",
+          "host": "Stephen F. Austin",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934109"
+        }
       },
       {
         "id": 204,
@@ -649,7 +803,14 @@
         "scores": [
           37,
           43
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Provost Umphrey Stadium",
+          "city": "Beaumont, TX",
+          "host": "Lamar",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934108"
+        }
       },
       {
         "id": 205,
@@ -667,7 +828,14 @@
         "scores": [
           49,
           14
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Tarleton Memorial Stadium",
+          "city": "Stephenville, TX",
+          "host": "Tarleton State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934106"
+        }
       },
       {
         "id": 206,
@@ -685,7 +853,14 @@
         "scores": [
           35,
           28
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "The DakotaDome",
+          "city": "Vermillion, SD",
+          "host": "South Dakota",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934103"
+        }
       },
       {
         "id": 207,
@@ -703,7 +878,14 @@
         "scores": [
           38,
           35
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Stambaugh Stadium",
+          "city": "Youngstown, OH",
+          "host": "Youngstown State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934110"
+        }
       },
       {
         "id": 208,
@@ -721,7 +903,14 @@
         "scores": [
           62,
           27
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Dana J. Dykhouse Stadium",
+          "city": "Brookings, SD",
+          "host": "South Dakota State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934107"
+        }
       },
       {
         "id": 301,
@@ -739,7 +928,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Bobcat Stadium (MT)",
+          "city": "Bozeman, MT",
+          "host": "Montana State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934111"
+        }
       },
       {
         "id": 302,
@@ -757,7 +953,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Homer Bryce Stadium",
+          "city": "Nacogdoches, TX",
+          "host": "Stephen F. Austin",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934114"
+        }
       },
       {
         "id": 303,
@@ -775,7 +978,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Tarleton Memorial Stadium",
+          "city": "Stephenville, TX",
+          "host": "Tarleton State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934113"
+        }
       },
       {
         "id": 304,
@@ -793,7 +1003,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Dana J. Dykhouse Stadium",
+          "city": "Brookings, SD",
+          "host": "South Dakota State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934112"
+        }
       },
       {
         "id": 401,
@@ -847,7 +1064,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "FirstBank Stadium",
+          "city": "Nashville, TN",
+          "host": "",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401934117"
+        }
       }
     ],
     "round_names": {
@@ -859,7 +1083,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-06T23:30:18.672873+00:00",
-    "checked_at": "2026-12-06T23:30:18.672873+00:00"
+    "updated_at": "2026-12-07T15:47:26.181475+00:00",
+    "checked_at": "2026-12-07T15:47:26.181475+00:00"
   }
 }

@@ -13,7 +13,7 @@
   "all_d1_games_count": 1638,
   "non_d1_games_count": 69,
   "season": 2026,
-  "generated_at": "2026-12-06T17:43:33.289143+00:00",
+  "generated_at": "2026-12-07T15:46:51.678813+00:00",
   "latest_game": "2026-12-06T03:00:00+00:00",
   "games_count": 901,
   "team_count": 138,
@@ -62,7 +62,7 @@
   "rank_history": {
     "current": {
       "period": "2026-12-06",
-      "generated_at": "2026-12-06T17:43:33.289143+00:00",
+      "generated_at": "2026-12-07T15:46:51.678813+00:00",
       "fbs": {
         "Utah": 1,
         "Georgia": 2,
@@ -701,7 +701,7 @@
         }
       },
       "independent": false,
-      "average_resume": 19.048644218415415,
+      "average_resume": 19.04864421841541,
       "network_score": 103.27210304285583,
       "opponent_network_score": 61.74177400297486,
       "games": 48,
@@ -794,7 +794,7 @@
       },
       "independent": false,
       "average_resume": 10.959575621282646,
-      "network_score": 91.30567659176904,
+      "network_score": 91.30567659176903,
       "opponent_network_score": 63.20588683590862,
       "games": 54,
       "rank": 2
@@ -906,8 +906,8 @@
       },
       "independent": false,
       "average_resume": 10.452072108364309,
-      "network_score": 91.21880656960585,
-      "opponent_network_score": 59.60292351000609,
+      "network_score": 91.21880656960583,
+      "opponent_network_score": 59.60292351000608,
       "games": 48,
       "rank": 3
     },
@@ -1017,7 +1017,7 @@
         }
       },
       "independent": false,
-      "average_resume": 3.463955338917581,
+      "average_resume": 3.4639553389175757,
       "network_score": 84.00458413484138,
       "opponent_network_score": 69.1476049968,
       "games": 56,
@@ -1115,8 +1115,8 @@
       },
       "independent": false,
       "average_resume": -6.058364169194363,
-      "network_score": 62.88499668687781,
-      "opponent_network_score": 61.51036693453998,
+      "network_score": 62.884996686877834,
+      "opponent_network_score": 61.510366934539974,
       "games": 54,
       "rank": 5
     },
@@ -1186,8 +1186,8 @@
         }
       },
       "independent": false,
-      "average_resume": -5.101714024705018,
-      "network_score": 62.36277045841593,
+      "average_resume": -5.1017140247050214,
+      "network_score": 62.36277045841591,
       "opponent_network_score": 66.26044361206691,
       "games": 32,
       "rank": 6
@@ -1386,7 +1386,7 @@
       },
       "independent": false,
       "average_resume": -7.062617771931789,
-      "network_score": 58.63179644964783,
+      "network_score": 58.63179644964782,
       "opponent_network_score": 60.35650395988617,
       "games": 39,
       "rank": 8
@@ -1468,8 +1468,8 @@
       },
       "independent": false,
       "average_resume": -24.870551085588385,
-      "network_score": 52.56862888058977,
-      "opponent_network_score": 41.16189190010721,
+      "network_score": 52.56862888058976,
+      "opponent_network_score": 41.16189190010719,
       "games": 39,
       "rank": 9
     },
@@ -1570,8 +1570,8 @@
       },
       "independent": false,
       "average_resume": -15.334916017660314,
-      "network_score": 50.531964860626424,
-      "opponent_network_score": 60.167809662958206,
+      "network_score": 50.53196486062641,
+      "opponent_network_score": 60.16780966295819,
       "games": 52,
       "rank": 10
     },
@@ -1656,8 +1656,8 @@
         }
       },
       "independent": false,
-      "average_resume": -14.883837627148006,
-      "network_score": 49.70518745857627,
+      "average_resume": -14.883837627148008,
+      "network_score": 49.70518745857626,
       "opponent_network_score": 59.690446831505085,
       "games": 40,
       "rank": 11
@@ -1709,7 +1709,7 @@
       },
       "independent": false,
       "average_resume": -22.41077411592545,
-      "network_score": 48.82154193057242,
+      "network_score": 48.82154193057243,
       "opponent_network_score": 29.500122079078,
       "games": 26,
       "rank": 12
@@ -1806,8 +1806,8 @@
       },
       "independent": false,
       "average_resume": -27.583344410450653,
-      "network_score": 43.757552443677454,
-      "opponent_network_score": 40.79742362492364,
+      "network_score": 43.75755244367746,
+      "opponent_network_score": 40.79742362492366,
       "games": 38,
       "rank": 13
     },
@@ -1898,7 +1898,7 @@
       },
       "independent": false,
       "average_resume": -35.73444072239548,
-      "network_score": 40.917313019184306,
+      "network_score": 40.91731301918431,
       "opponent_network_score": 51.989995738116825,
       "games": 39,
       "rank": 14
@@ -1990,8 +1990,8 @@
       },
       "independent": false,
       "average_resume": -32.742168378286,
-      "network_score": 39.5869679233166,
-      "opponent_network_score": 46.566316319482446,
+      "network_score": 39.58696792331661,
+      "opponent_network_score": 46.56631631948244,
       "games": 40,
       "rank": 15
     },
@@ -2067,7 +2067,7 @@
       },
       "independent": false,
       "average_resume": -33.86791334210844,
-      "network_score": 35.0034236091049,
+      "network_score": 35.003423609104914,
       "opponent_network_score": 50.559232765334905,
       "games": 27,
       "rank": 16
@@ -2144,8 +2144,8 @@
       },
       "independent": false,
       "average_resume": -36.63795943617581,
-      "network_score": 34.25962325183183,
-      "opponent_network_score": 47.760244106788726,
+      "network_score": 34.25962325183184,
+      "opponent_network_score": 47.76024410678873,
       "games": 31,
       "rank": 17
     },
@@ -2323,8 +2323,8 @@
       },
       "independent": false,
       "average_resume": -38.55623421482819,
-      "network_score": 28.662404309746048,
-      "opponent_network_score": 43.80890048213589,
+      "network_score": 28.66240430974604,
+      "opponent_network_score": 43.8089004821359,
       "games": 50,
       "rank": 19
     },
@@ -2430,7 +2430,7 @@
       },
       "independent": false,
       "average_resume": -40.15914219288346,
-      "network_score": 28.450689214327273,
+      "network_score": 28.45068921432727,
       "opponent_network_score": 48.369146541397136,
       "games": 38,
       "rank": 20
@@ -2512,7 +2512,7 @@
       },
       "independent": false,
       "average_resume": -34.77304744513289,
-      "network_score": 25.33157841397431,
+      "network_score": 25.331578413974317,
       "opponent_network_score": 52.44254328180551,
       "games": 24,
       "rank": 21
@@ -2589,7 +2589,7 @@
       },
       "independent": false,
       "average_resume": -38.60991374160978,
-      "network_score": 11.495926292334726,
+      "network_score": 11.495926292334735,
       "opponent_network_score": 38.41560039572151,
       "games": 25,
       "rank": 22
@@ -2692,7 +2692,7 @@
       "independent": false,
       "average_resume": -46.44397785496648,
       "network_score": 7.916892359229001,
-      "opponent_network_score": 46.61788602741895,
+      "opponent_network_score": 46.61788602741894,
       "games": 34,
       "rank": 23
     },
@@ -2821,13 +2821,13 @@
       "independent": true,
       "average_resume": -47.92493474243176,
       "network_score": null,
-      "opponent_network_score": 34.02922349543816,
+      "opponent_network_score": 34.02922349543815,
       "games": 19,
       "rank": null
     }
   ],
   "playoffs": {
-    "as_of": "2026-12-06T17:43:33.289143+00:00",
+    "as_of": "2026-12-07T15:46:51.678813+00:00",
     "rules_season": 2026,
     "fbs": {
       "mode": "official",
@@ -2922,7 +2922,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "DKR-Texas Memorial Stadium",
+            "city": "Austin, TX",
+            "host": "Texas",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874297"
+          }
         },
         {
           "id": 104,
@@ -2940,7 +2947,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "LaVell Edwards Stadium",
+            "city": "Provo, UT",
+            "host": "BYU",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874295"
+          }
         },
         {
           "id": 105,
@@ -2958,7 +2972,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Neyland Stadium",
+            "city": "Knoxville, TN",
+            "host": "Tennessee",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874296"
+          }
         },
         {
           "id": 108,
@@ -2976,7 +2997,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Hard Rock Stadium",
+            "city": "Miami Gardens, FL",
+            "host": "Miami",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874298"
+          }
         },
         {
           "id": 201,
@@ -2994,7 +3022,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Rose Bowl",
+            "stadium": "Rose Bowl",
+            "city": "Pasadena, CA",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874321"
+          }
         },
         {
           "id": 202,
@@ -3012,7 +3047,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Peach Bowl",
+            "stadium": "Mercedes-Benz Stadium",
+            "city": "Atlanta, GA",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874342"
+          }
         },
         {
           "id": 203,
@@ -3030,7 +3072,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Cotton Bowl",
+            "stadium": "AT&T Stadium",
+            "city": "Arlington, TX",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874320"
+          }
         },
         {
           "id": 204,
@@ -3048,7 +3097,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Fiesta Bowl",
+            "stadium": "State Farm Stadium",
+            "city": "Glendale, AZ",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874299"
+          }
         },
         {
           "id": 301,
@@ -3066,7 +3122,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Orange Bowl",
+            "stadium": "Hard Rock Stadium",
+            "city": "Miami Gardens, FL",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874300"
+          }
         },
         {
           "id": 302,
@@ -3084,7 +3147,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "Sugar Bowl",
+            "stadium": "Caesars Superdome",
+            "city": "New Orleans, LA",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874301"
+          }
         },
         {
           "id": 401,
@@ -3102,7 +3172,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Allegiant Stadium",
+            "city": "Las Vegas, NV",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
+          }
         }
       ],
       "round_names": {
@@ -3113,8 +3190,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
       "season": 2026,
-      "updated_at": "2026-12-06T23:30:18.672873+00:00",
-      "checked_at": "2026-12-06T23:30:18.672873+00:00",
+      "updated_at": "2026-12-07T15:47:26.181475+00:00",
+      "checked_at": "2026-12-07T15:47:26.181475+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -3135,6 +3212,40 @@
               "Texas Tech",
               "Miami"
             ]
+          ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "DKR-Texas Memorial Stadium",
+              "city": "Austin, TX",
+              "host": "Texas",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874297",
+              "date": "12/19/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "LaVell Edwards Stadium",
+              "city": "Provo, UT",
+              "host": "BYU",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874295",
+              "date": "12/18/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Neyland Stadium",
+              "city": "Knoxville, TN",
+              "host": "Tennessee",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874296",
+              "date": "12/19/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Hard Rock Stadium",
+              "city": "Miami Gardens, FL",
+              "host": "Miami",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874298",
+              "date": "12/19/2026"
+            }
           ],
           "winners": [
             null,
@@ -3169,6 +3280,40 @@
               null
             ]
           ],
+          "sites": [
+            {
+              "bowl": "Rose Bowl",
+              "stadium": "Rose Bowl",
+              "city": "Pasadena, CA",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874321",
+              "date": "01/01/2027"
+            },
+            {
+              "bowl": "Peach Bowl",
+              "stadium": "Mercedes-Benz Stadium",
+              "city": "Atlanta, GA",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874342",
+              "date": "01/01/2027"
+            },
+            {
+              "bowl": "Cotton Bowl",
+              "stadium": "AT&T Stadium",
+              "city": "Arlington, TX",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874320",
+              "date": "01/01/2027"
+            },
+            {
+              "bowl": "Fiesta Bowl",
+              "stadium": "State Farm Stadium",
+              "city": "Glendale, AZ",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874299",
+              "date": "12/30/2026"
+            }
+          ],
           "winners": [
             null,
             null,
@@ -3194,6 +3339,24 @@
               null
             ]
           ],
+          "sites": [
+            {
+              "bowl": "Orange Bowl",
+              "stadium": "Hard Rock Stadium",
+              "city": "Miami Gardens, FL",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874300",
+              "date": "01/14/2027"
+            },
+            {
+              "bowl": "Sugar Bowl",
+              "stadium": "Caesars Superdome",
+              "city": "New Orleans, LA",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874301",
+              "date": "01/15/2027"
+            }
+          ],
           "winners": [
             null,
             null
@@ -3210,6 +3373,16 @@
               null,
               null
             ]
+          ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "Allegiant Stadium",
+              "city": "Las Vegas, NV",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322",
+              "date": "01/25/2027"
+            }
           ],
           "winners": [
             null
@@ -3387,7 +3560,14 @@
           "scores": [
             41,
             34
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Kessler Stadium",
+            "city": "West Long Branch, NJ",
+            "host": "Monmouth",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934095"
+          }
         },
         {
           "id": 104,
@@ -3405,7 +3585,14 @@
           "scores": [
             38,
             41
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Alerus Center",
+            "city": "Grand Forks, ND",
+            "host": "North Dakota",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934096"
+          }
         },
         {
           "id": 106,
@@ -3423,7 +3610,14 @@
           "scores": [
             14,
             17
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Goodman Stadium",
+            "city": "Bethlehem, PA",
+            "host": "Lehigh",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934097"
+          }
         },
         {
           "id": 108,
@@ -3441,7 +3635,14 @@
           "scores": [
             37,
             30
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Fortera Stadium",
+            "city": "Clarksville, TN",
+            "host": "Austin Peay",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934098"
+          }
         },
         {
           "id": 110,
@@ -3459,7 +3660,14 @@
           "scores": [
             32,
             48
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Washington-Grizzly Stadium",
+            "city": "Missoula, MT",
+            "host": "Montana",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934102"
+          }
         },
         {
           "id": 112,
@@ -3477,7 +3685,14 @@
           "scores": [
             16,
             49
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "J. Lawrence Walkup Skydome",
+            "city": "Flagstaff, AZ",
+            "host": "Northern Arizona",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934101"
+          }
         },
         {
           "id": 114,
@@ -3495,7 +3710,14 @@
           "scores": [
             13,
             31
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Tucker Stadium",
+            "city": "Cookeville, TN",
+            "host": "Tennessee Tech",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934100"
+          }
         },
         {
           "id": 116,
@@ -3513,7 +3735,14 @@
           "scores": [
             10,
             48
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Stewart Stadium",
+            "city": "Ogden, UT",
+            "host": "Weber State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934099"
+          }
         },
         {
           "id": 201,
@@ -3531,7 +3760,14 @@
           "scores": [
             48,
             19
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Bobcat Stadium (MT)",
+            "city": "Bozeman, MT",
+            "host": "Montana State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934105"
+          }
         },
         {
           "id": 202,
@@ -3549,7 +3785,14 @@
           "scores": [
             55,
             14
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Five Star Stadium",
+            "city": "Macon, GA",
+            "host": "Mercer",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934104"
+          }
         },
         {
           "id": 203,
@@ -3567,7 +3810,14 @@
           "scores": [
             52,
             7
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Homer Bryce Stadium",
+            "city": "Nacogdoches, TX",
+            "host": "Stephen F. Austin",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934109"
+          }
         },
         {
           "id": 204,
@@ -3585,7 +3835,14 @@
           "scores": [
             37,
             43
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Provost Umphrey Stadium",
+            "city": "Beaumont, TX",
+            "host": "Lamar",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934108"
+          }
         },
         {
           "id": 205,
@@ -3603,7 +3860,14 @@
           "scores": [
             49,
             14
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Tarleton Memorial Stadium",
+            "city": "Stephenville, TX",
+            "host": "Tarleton State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934106"
+          }
         },
         {
           "id": 206,
@@ -3621,7 +3885,14 @@
           "scores": [
             35,
             28
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "The DakotaDome",
+            "city": "Vermillion, SD",
+            "host": "South Dakota",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934103"
+          }
         },
         {
           "id": 207,
@@ -3639,7 +3910,14 @@
           "scores": [
             38,
             35
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Stambaugh Stadium",
+            "city": "Youngstown, OH",
+            "host": "Youngstown State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934110"
+          }
         },
         {
           "id": 208,
@@ -3657,7 +3935,14 @@
           "scores": [
             62,
             27
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Dana J. Dykhouse Stadium",
+            "city": "Brookings, SD",
+            "host": "South Dakota State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934107"
+          }
         },
         {
           "id": 301,
@@ -3675,7 +3960,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Bobcat Stadium (MT)",
+            "city": "Bozeman, MT",
+            "host": "Montana State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934111"
+          }
         },
         {
           "id": 302,
@@ -3693,7 +3985,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Homer Bryce Stadium",
+            "city": "Nacogdoches, TX",
+            "host": "Stephen F. Austin",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934114"
+          }
         },
         {
           "id": 303,
@@ -3711,7 +4010,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Tarleton Memorial Stadium",
+            "city": "Stephenville, TX",
+            "host": "Tarleton State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934113"
+          }
         },
         {
           "id": 304,
@@ -3729,7 +4035,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Dana J. Dykhouse Stadium",
+            "city": "Brookings, SD",
+            "host": "South Dakota State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934112"
+          }
         },
         {
           "id": 401,
@@ -3783,7 +4096,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "FirstBank Stadium",
+            "city": "Nashville, TN",
+            "host": "",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401934117"
+          }
         }
       ],
       "round_names": {
@@ -3795,8 +4115,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-12-06T23:30:18.672873+00:00",
-      "checked_at": "2026-12-06T23:30:18.672873+00:00",
+      "updated_at": "2026-12-07T15:47:26.181475+00:00",
+      "checked_at": "2026-12-07T15:47:26.181475+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -3833,6 +4153,72 @@
               "Western Illinois",
               "Weber State"
             ]
+          ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "Kessler Stadium",
+              "city": "West Long Branch, NJ",
+              "host": "Monmouth",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934095",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Alerus Center",
+              "city": "Grand Forks, ND",
+              "host": "North Dakota",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934096",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Goodman Stadium",
+              "city": "Bethlehem, PA",
+              "host": "Lehigh",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934097",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Fortera Stadium",
+              "city": "Clarksville, TN",
+              "host": "Austin Peay",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934098",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Washington-Grizzly Stadium",
+              "city": "Missoula, MT",
+              "host": "Montana",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934102",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "J. Lawrence Walkup Skydome",
+              "city": "Flagstaff, AZ",
+              "host": "Northern Arizona",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934101",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Tucker Stadium",
+              "city": "Cookeville, TN",
+              "host": "Tennessee Tech",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934100",
+              "date": "11/28/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Stewart Stadium",
+              "city": "Ogden, UT",
+              "host": "Weber State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934099",
+              "date": "11/28/2026"
+            }
           ],
           "winners": [
             "Harvard",
@@ -3891,6 +4277,72 @@
               "Weber State"
             ]
           ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "Bobcat Stadium (MT)",
+              "city": "Bozeman, MT",
+              "host": "Montana State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934105",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Five Star Stadium",
+              "city": "Macon, GA",
+              "host": "Mercer",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934104",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Homer Bryce Stadium",
+              "city": "Nacogdoches, TX",
+              "host": "Stephen F. Austin",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934109",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Provost Umphrey Stadium",
+              "city": "Beaumont, TX",
+              "host": "Lamar",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934108",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Tarleton Memorial Stadium",
+              "city": "Stephenville, TX",
+              "host": "Tarleton State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934106",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "The DakotaDome",
+              "city": "Vermillion, SD",
+              "host": "South Dakota",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934103",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Stambaugh Stadium",
+              "city": "Youngstown, OH",
+              "host": "Youngstown State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934110",
+              "date": "12/05/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Dana J. Dykhouse Stadium",
+              "city": "Brookings, SD",
+              "host": "South Dakota State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934107",
+              "date": "12/05/2026"
+            }
+          ],
           "winners": [
             "Montana State",
             "Mercer",
@@ -3932,6 +4384,40 @@
               "South Dakota State"
             ]
           ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "Bobcat Stadium (MT)",
+              "city": "Bozeman, MT",
+              "host": "Montana State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934111",
+              "date": "12/11/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Homer Bryce Stadium",
+              "city": "Nacogdoches, TX",
+              "host": "Stephen F. Austin",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934114",
+              "date": "12/12/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Tarleton Memorial Stadium",
+              "city": "Stephenville, TX",
+              "host": "Tarleton State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934113",
+              "date": "12/12/2026"
+            },
+            {
+              "bowl": "",
+              "stadium": "Dana J. Dykhouse Stadium",
+              "city": "Brookings, SD",
+              "host": "South Dakota State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934112",
+              "date": "12/12/2026"
+            }
+          ],
           "winners": [
             null,
             null,
@@ -3957,6 +4443,14 @@
               null
             ]
           ],
+          "sites": [
+            {
+              "date": "12/19/2026"
+            },
+            {
+              "date": "12/19/2026"
+            }
+          ],
           "winners": [
             null,
             null
@@ -3974,6 +4468,16 @@
               null
             ]
           ],
+          "sites": [
+            {
+              "bowl": "",
+              "stadium": "FirstBank Stadium",
+              "city": "Nashville, TN",
+              "host": "",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401934117",
+              "date": "01/11/2027"
+            }
+          ],
           "winners": [
             null
           ],
@@ -3985,6 +4489,1212 @@
       "champion": null,
       "completed_games": 16
     }
+  },
+  "bowls": {
+    "games": [
+      {
+        "id": "401874421",
+        "name": "Cricket Celebration Bowl",
+        "date": "2026-12-12T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Prairie View A&M",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "South Carolina State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Mercedes-Benz Stadium",
+        "city": "Atlanta, GA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874421"
+      },
+      {
+        "id": "401874403",
+        "name": "IS4S Salute to Veterans Bowl",
+        "date": "2026-12-15T22:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Kennesaw State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Tulsa",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Cramton Bowl",
+        "city": "Montgomery, AL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874403"
+      },
+      {
+        "id": "401874404",
+        "name": "Frisco Football Classic",
+        "date": "2026-12-16T02:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "North Texas",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Buffalo",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Ford Center At The Star",
+        "city": "Frisco, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874404"
+      },
+      {
+        "id": "401932016",
+        "name": "TransPerfect San Juan Bowl",
+        "date": "2026-12-17T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "South Alabama",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Fresno State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Hiram Bithorn Stadium",
+        "city": "San Juan",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401932016"
+      },
+      {
+        "id": "401874405",
+        "name": "CURE Auto Insurance Boca Raton Bowl",
+        "date": "2026-12-18T16:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "UConn",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Florida Atlantic",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Flagler Credit Union Stadium",
+        "city": "Boca Raton, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874405"
+      },
+      {
+        "id": "401874406",
+        "name": "Union Home Mortgage Gasparilla Bowl",
+        "date": "2026-12-18T19:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Cincinnati",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Alabama",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Raymond James Stadium",
+        "city": "Tampa, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874406"
+      },
+      {
+        "id": "401874295",
+        "name": "College Football Playoff First Round Game",
+        "date": "2026-12-19T01:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Indiana",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "BYU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "LaVell Edwards Stadium",
+        "city": "Provo, UT",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874295"
+      },
+      {
+        "id": "401874296",
+        "name": "College Football Playoff First Round Game",
+        "date": "2026-12-19T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Iowa",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Tennessee",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Neyland Stadium",
+        "city": "Knoxville, TN",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874296"
+      },
+      {
+        "id": "401874297",
+        "name": "College Football Playoff First Round Game",
+        "date": "2026-12-19T20:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Boise State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Texas",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "DKR-Texas Memorial Stadium",
+        "city": "Austin, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874297"
+      },
+      {
+        "id": "401874298",
+        "name": "College Football Playoff First Round Game",
+        "date": "2026-12-20T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Texas Tech",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Miami",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Hard Rock Stadium",
+        "city": "Miami Gardens, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874298"
+      },
+      {
+        "id": "401874407",
+        "name": "Myrtle Beach Bowl",
+        "date": "2026-12-21T16:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "App State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Middle Tennessee",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Brooks Stadium (SC)",
+        "city": "Conway, SC",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874407"
+      },
+      {
+        "id": "401874408",
+        "name": "Famous Idaho Potato Bowl",
+        "date": "2026-12-21T19:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Western Michigan",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Texas State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Albertsons Stadium",
+        "city": "Boise, ID",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874408"
+      },
+      {
+        "id": "401874409",
+        "name": "Sanders Grossman Law Puerto Rico Bowl",
+        "date": "2026-12-22T18:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Delaware",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Miami (OH)",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Juan Ram\u00f3n Loubriel Stadium",
+        "city": "Bayamon",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874409"
+      },
+      {
+        "id": "401874410",
+        "name": "StaffDNA Cure Bowl",
+        "date": "2026-12-22T22:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Toledo",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Georgia Southern",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Acrisure Bounce House",
+        "city": "Orlando, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874410"
+      },
+      {
+        "id": "401874411",
+        "name": "Radiance Technologies Independence Bowl",
+        "date": "2026-12-23T01:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Arizona State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Washington",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Independence Stadium",
+        "city": "Shreveport, LA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874411"
+      },
+      {
+        "id": "401874412",
+        "name": "AWM New Orleans Bowl",
+        "date": "2026-12-23T19:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Louisiana",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Jacksonville State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Caesars Superdome",
+        "city": "New Orleans, LA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874412"
+      },
+      {
+        "id": "401874413",
+        "name": "Lockheed Martin Armed Forces Bowl",
+        "date": "2026-12-23T22:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "UTSA",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Air Force",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Amon G. Carter Stadium",
+        "city": "Fort Worth, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874413"
+      },
+      {
+        "id": "401915245",
+        "name": "San Diego County Credit Union Poinsettia Bowl",
+        "date": "2026-12-24T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Stanford",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Oregon State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Snapdragon Stadium",
+        "city": "San Diego, CA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401915245"
+      },
+      {
+        "id": "401874414",
+        "name": "Frisco Bowl",
+        "date": "2026-12-24T02:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Liberty",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "New Mexico",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Ford Center At The Star",
+        "city": "Frisco, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874414"
+      },
+      {
+        "id": "401874415",
+        "name": "Isleta New Mexico Bowl",
+        "date": "2026-12-24T19:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Wyoming",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Tulane",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "University Stadium (NM)",
+        "city": "Albuquerque, NM",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874415"
+      },
+      {
+        "id": "401874416",
+        "name": "Sheraton Hawai\u02bbi Bowl",
+        "date": "2026-12-25T00:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "San Diego State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "UNLV",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Clarence T.C. Ching Athletics Complex",
+        "city": "Honolulu, HI",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874416"
+      },
+      {
+        "id": "401874417",
+        "name": "Bad Boy Mowers Pinstripe Bowl",
+        "date": "2026-12-26T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Virginia",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Northwestern",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Yankee Stadium",
+        "city": "Bronx, NY",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874417"
+      },
+      {
+        "id": "401874418",
+        "name": "Wasabi Fenway Bowl",
+        "date": "2026-12-26T19:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "James Madison",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Pittsburgh",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Fenway Park",
+        "city": "Boston, MA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874418"
+      },
+      {
+        "id": "401874419",
+        "name": "Duke's Mayo Bowl",
+        "date": "2026-12-26T20:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Illinois",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "North Carolina",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Bank of America Stadium",
+        "city": "Charlotte, NC",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874419"
+      },
+      {
+        "id": "401874420",
+        "name": "68 Ventures Bowl",
+        "date": "2026-12-26T22:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Marshall",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Central Michigan",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Hancock Whitney Stadium",
+        "city": "Mobile, AL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874420"
+      },
+      {
+        "id": "401874422",
+        "name": "Cactus Bowl",
+        "date": "2026-12-27T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Minnesota",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "UCF",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Mountain America Stadium",
+        "city": "Tempe, AZ",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874422"
+      },
+      {
+        "id": "401874423",
+        "name": "Freedom Mortgage Military Bowl",
+        "date": "2026-12-28T19:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Army",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Virginia Tech",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Navy-Marine Corps Memorial Stadium",
+        "city": "Annapolis, MD",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874423"
+      },
+      {
+        "id": "401915453",
+        "name": "The Onion Holiday Bowl",
+        "date": "2026-12-28T22:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Duke",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Arizona",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Snapdragon Stadium",
+        "city": "San Diego, CA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401915453"
+      },
+      {
+        "id": "401874424",
+        "name": "JLab Birmingham Bowl",
+        "date": "2026-12-29T19:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "East Carolina",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "South Carolina",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Protective Stadium",
+        "city": "Birmingham, AL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874424"
+      },
+      {
+        "id": "401874425",
+        "name": "Pop-Tarts Bowl",
+        "date": "2026-12-29T22:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Oklahoma State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Clemson",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Camping World Stadium",
+        "city": "Orlando, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874425"
+      },
+      {
+        "id": "401874426",
+        "name": "Valero Alamo Bowl",
+        "date": "2026-12-30T02:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Houston",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Oregon",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Alamodome",
+        "city": "San Antonio, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874426"
+      },
+      {
+        "id": "401874427",
+        "name": "TaxSlayer Gator Bowl",
+        "date": "2026-12-30T16:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Louisville",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Auburn",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "EverBank Stadium",
+        "city": "Jacksonville, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874427"
+      },
+      {
+        "id": "401874428",
+        "name": "Liberty Mutual Music City Bowl",
+        "date": "2026-12-30T20:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Penn State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Kentucky",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Nissan Stadium",
+        "city": "Nashville, TN",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874428"
+      },
+      {
+        "id": "401874299",
+        "name": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+        "date": "2026-12-31T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Utah",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "State Farm Stadium",
+        "city": "Glendale, AZ",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874299"
+      },
+      {
+        "id": "401874429",
+        "name": "ReliaQuest Bowl",
+        "date": "2026-12-31T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Florida",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Nebraska",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Raymond James Stadium",
+        "city": "Tampa, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874429"
+      },
+      {
+        "id": "401874396",
+        "name": "Old El Paso Sun Bowl",
+        "date": "2026-12-31T19:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "SMU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "UCLA",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Sun Bowl",
+        "city": "El Paso, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874396"
+      },
+      {
+        "id": "401874430",
+        "name": "Las Vegas Bowl",
+        "date": "2026-12-31T20:45Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "USC",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Ole Miss",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Allegiant Stadium",
+        "city": "Las Vegas, NV",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874430"
+      },
+      {
+        "id": "401874431",
+        "name": "Kinder's Texas Bowl",
+        "date": "2027-01-01T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Baylor",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Missouri",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Reliant Stadium",
+        "city": "Houston, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874431"
+      },
+      {
+        "id": "401874320",
+        "name": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+        "date": "2027-01-01T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Notre Dame",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "AT&T Stadium",
+        "city": "Arlington, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874320"
+      },
+      {
+        "id": "401874342",
+        "name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+        "date": "2027-01-01T21:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Georgia",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Mercedes-Benz Stadium",
+        "city": "Atlanta, GA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874342"
+      },
+      {
+        "id": "401874321",
+        "name": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+        "date": "2027-01-02T01:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Wake Forest",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Rose Bowl",
+        "city": "Pasadena, CA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874321"
+      },
+      {
+        "id": "401874432",
+        "name": "Ethos Citrus Bowl",
+        "date": "2027-01-02T17:00Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Oklahoma",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Wisconsin",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Camping World Stadium",
+        "city": "Orlando, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874432"
+      },
+      {
+        "id": "401874433",
+        "name": "SERVPRO First Responder Bowl",
+        "date": "2027-01-02T20:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Memphis",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "Louisiana Tech",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Gerald J. Ford Stadium",
+        "city": "Dallas, TX",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874433"
+      },
+      {
+        "id": "401923399",
+        "name": "Snoop Dogg Arizona Bowl",
+        "date": "2027-01-02T21:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Ohio",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "North Dakota State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Casino Del Sol Stadium",
+        "city": "Tucson, AZ",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401923399"
+      },
+      {
+        "id": "401874395",
+        "name": "AutoZone Liberty Bowl",
+        "date": "2027-01-03T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": "Iowa State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": "LSU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Simmons Bank Liberty Stadium",
+        "city": "Memphis, TN",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874395"
+      },
+      {
+        "id": "401874300",
+        "name": "College Football Playoff Semifinal at the Capital One Orange Bowl",
+        "date": "2027-01-15T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Hard Rock Stadium",
+        "city": "Miami Gardens, FL",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874300"
+      },
+      {
+        "id": "401874301",
+        "name": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+        "date": "2027-01-16T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Caesars Superdome",
+        "city": "New Orleans, LA",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874301"
+      },
+      {
+        "id": "401874322",
+        "name": "College Football Playoff National Championship Presented by AT&T",
+        "date": "2027-01-26T00:30Z",
+        "time_tba": false,
+        "teams": [
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "away"
+          },
+          {
+            "team": null,
+            "logo": "",
+            "score": null,
+            "side": "home"
+          }
+        ],
+        "stadium": "Allegiant Stadium",
+        "city": "Las Vegas, NV",
+        "status": "Scheduled",
+        "final": false,
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
+      }
+    ],
+    "updated_at": "2026-12-07T15:50:23.842958+00:00",
+    "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3"
   },
   "team_logos": {
     "Abilene Christian": {
@@ -5707,7 +7417,7 @@
       }
     ]
   },
-  "recent_espn_checks": 51,
-  "refresh_mode": "live",
+  "recent_espn_checks": 0,
+  "refresh_mode": "frozen",
   "source_url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv"
 }

@@ -111,6 +111,47 @@ def parse(c, division, season=2026):
                 nodes=nodes, round_names=names, source_url=SOURCES[division], season=season)
 
 
+
+def enrich_sites(bracket, division, fetch):
+    """Join venue metadata by season, date and participants, never by seed order."""
+    days = {}
+    for node in bracket['nodes']:
+        if not node.get('date'): continue
+        day = datetime.strptime(node['date'], '%m/%d/%Y').strftime('%Y%m%d')
+        if day not in days:
+            try:
+                url = f'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates={day}&groups={80 if division == "fbs" else 81}&limit=1000'
+                days[day] = json.loads(fetch(url))['events']
+                if len(days[day]) >= 1000: raise ValueError('Venue scoreboard pagination required')
+            except Exception as exc:
+                days[day] = []
+                print(f'Playoff venue lookup unavailable for {day}: {exc}')
+        known = {t for t in node['teams'] if t}
+        matches = []
+        for event in days[day]:
+            if int(event.get('season', {}).get('year', 0)) != bracket['season']: continue
+            comp = event['competitions'][0]
+            names = {t['team'].get('location', '').strip() for t in comp['competitors']}
+            names -= {'', 'TBA', 'TBD'}
+            headline = ' '.join(n.get('headline', '') for n in comp.get('notes', []))
+            # Blank future matchups can only match a unique playoff event on that date.
+            if names != known: continue
+            if len(known) < 2 and not ('College Football Playoff' in headline or 'FCS Championship' in headline): continue
+            matches.append((event, comp, headline))
+        if len(matches) != 1: continue
+        event, comp, headline = matches[0]
+        venue = comp.get('venue') or {}
+        if not venue.get('fullName'): continue
+        address = venue.get('address', {})
+        bowl = next((b for b in ('Rose Bowl', 'Peach Bowl', 'Cotton Bowl', 'Fiesta Bowl', 'Orange Bowl', 'Sugar Bowl') if b in headline), '')
+        host = next((t['team'].get('location', '') for t in comp['competitors'] if t.get('homeAway') == 'home'), '')
+        node['site'] = dict(bowl=bowl, stadium=venue['fullName'],
+                            city=', '.join(filter(None, [address.get('city'), address.get('state')])),
+                            host=host if host in known and not comp.get('neutralSite') else '',
+                            source_url=f'https://www.espn.com/college-football/game/_/gameId/{event["id"]}')
+    return bracket
+
+
 def render(bracket):
     """Rebuild later rounds from confirmed finals, never from an in-progress lead."""
     b = copy.deepcopy(bracket); nodes = sorted(b['nodes'], key=lambda n:n['id']); by_id = {n['id']:n for n in nodes}
@@ -128,7 +169,7 @@ def render(bracket):
         next_group = [n for n in nodes if n['round'] == r+1]
         indexes = {n['id']: i for i, n in enumerate(next_group)}
         b['rounds'].append(dict(name=b['round_names'].get(str(r), b['round_names'].get(r)),
-                                games=[n['teams'] for n in group], winners=[n['winner'] for n in group],
+                                games=[n['teams'] for n in group], sites=[dict(n.get('site', {}), date=n.get('date', '')) for n in group], winners=[n['winner'] for n in group],
                                 next_indices=[indexes.get(n['next']) for n in group]))
     b['champion'] = nodes[-1]['winner']; b['completed_games'] = sum(n['final'] for n in nodes)
     return b
@@ -153,10 +194,12 @@ def update(previous, fetch, now):
                     prior = {n['id']:n for n in old['nodes']}
                     for n in candidate['nodes']:
                         p = prior[n['id']]
+                        if p.get('site') and p.get('date') == n.get('date') and p['teams'] == n['teams']: n['site'] = p['site']
                         if p['next'] != n['next'] or p['next_slot'] != n['next_slot']:
                             raise ValueError('Official advancement path changed')
                         if p['final'] and not n['final']:
                             n.update(teams=p['teams'], winner=p['winner'], final=True, scores=p['scores'])
+                enrich_sites(candidate, div, fetch)
                 render(candidate)  # Validate before replacing the saved bracket.
                 candidate['updated_at'] = stamp
                 current = candidate

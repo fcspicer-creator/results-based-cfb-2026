@@ -1,5 +1,6 @@
 import playoffs
 import official_playoffs
+import bowls
 """Build a validated static site. --refresh downloads current public results first."""
 import argparse, csv, hashlib, io, json, math, shutil, time
 from datetime import datetime, timedelta, timezone
@@ -262,6 +263,9 @@ def main():
     if args.refresh or args.brackets_only:
         bracket_cache=official_playoffs.update(bracket_cache,fetch,datetime.now(timezone.utc))
     data['playoffs']=official_playoffs.apply(playoffs.project(data),bracket_cache)
+    data['bowls']=json.loads((ROOT/'latest.json').read_text()).get('bowls', {})
+    if args.refresh or args.brackets_only:
+        data['bowls']=bowls.update(data['bowls'],fetch,datetime.now(timezone.utc))
     data['team_logos']=json.loads((ROOT/'team_logos.json').read_text())
     data['conference_logos']=json.loads((ROOT/'conference_logos.json').read_text())
     data['fcs_coverage']=coverage

@@ -20,6 +20,20 @@ class BracketTests(unittest.TestCase):
         self.assertEqual(b['rounds'][1]['games'][0],['Montana State',None])
         self.assertEqual(b['rounds'][1]['games'][4],['Tarleton State',None])
         self.assertIsNone(b['champion'])
+    def test_venue_join_requires_season_and_matching_teams(self):
+        b={'season':2026,'nodes':[{'date':'12/19/2026','teams':['Boise State','Texas']}]}
+        e={'id':'123','season':{'year':2026},'competitions':[{'competitors':[{'team':{'location':'Boise State'},'homeAway':'away'},{'team':{'location':'Texas'},'homeAway':'home'}], 'venue':{'fullName':'DKR-Texas Memorial Stadium','address':{'city':'Austin','state':'TX'}},'notes':[]}]}
+        def fetch(_):return json.dumps({'events':[e]})
+        result=o.enrich_sites(copy.deepcopy(b),'fbs',fetch)
+        self.assertEqual(result['nodes'][0]['site']['host'],'Texas')
+        self.assertEqual(result['nodes'][0]['site']['city'],'Austin, TX')
+        e['season']['year']=2025
+        self.assertNotIn('site',o.enrich_sites(copy.deepcopy(b),'fbs',fetch)['nodes'][0])
+        e['season']['year']=2026;e['competitions'][0]['competitors'][0]['team']['location']='Ohio State'
+        self.assertNotIn('site',o.enrich_sites(copy.deepcopy(b),'fbs',fetch)['nodes'][0])
+    def test_unannounced_site_is_not_guessed(self):
+        b={'season':2026,'nodes':[{'date':'12/19/2026','teams':[None,None]}]}
+        self.assertNotIn('site',o.enrich_sites(b,'fcs',lambda _:json.dumps({'events':[]}))['nodes'][0])
     def test_empty_fbs_template_is_not_official(self):
         self.assertIsNone(o.parse(fixture('fbs-2026-unannounced'),'fbs'))
     def test_live_lead_never_advances(self):
