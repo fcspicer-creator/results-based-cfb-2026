@@ -13,7 +13,7 @@
   "all_d1_games_count": 1638,
   "non_d1_games_count": 69,
   "season": 2026,
-  "generated_at": "2026-12-10T23:54:16.140586+00:00",
+  "generated_at": "2026-12-10T23:57:51.149565+00:00",
   "latest_game": "2026-12-06T03:00:00+00:00",
   "games_count": 901,
   "team_count": 138,
@@ -62,7 +62,7 @@
   "rank_history": {
     "current": {
       "period": "2026-12-06",
-      "generated_at": "2026-12-10T23:54:16.140586+00:00",
+      "generated_at": "2026-12-10T23:57:51.149565+00:00",
       "fbs": {
         "Utah": 1,
         "Georgia": 2,
@@ -2827,7 +2827,7 @@
     }
   ],
   "playoffs": {
-    "as_of": "2026-12-10T23:54:16.140586+00:00",
+    "as_of": "2026-12-10T23:57:51.149565+00:00",
     "rules_season": 2026,
     "fbs": {
       "mode": "official",
@@ -3190,8 +3190,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
       "season": 2026,
-      "updated_at": "2026-12-10T23:54:32.294223+00:00",
-      "checked_at": "2026-12-10T23:54:32.294223+00:00",
+      "updated_at": "2026-12-10T23:58:05.358812+00:00",
+      "checked_at": "2026-12-10T23:58:05.358812+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -4115,8 +4115,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-12-10T23:54:32.294223+00:00",
-      "checked_at": "2026-12-10T23:54:32.294223+00:00",
+      "updated_at": "2026-12-10T23:58:05.358812+00:00",
+      "checked_at": "2026-12-10T23:58:05.358812+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -5693,7 +5693,7 @@
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
       }
     ],
-    "updated_at": "2026-12-10T23:54:35.637959+00:00",
+    "updated_at": "2026-12-10T23:58:08.924321+00:00",
     "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3"
   },
   "team_logos": {
@@ -7417,7 +7417,7 @@
       }
     ]
   },
-  "recent_espn_checks": 0,
-  "refresh_mode": "frozen",
+  "recent_espn_checks": 48,
+  "refresh_mode": "live",
   "source_url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv"
 }
