@@ -58,8 +58,12 @@ jobs:
         run: python -m unittest test_official_playoffs -v
       - name: Calculate and validate
         if: steps.window.outputs.active == 'true'
+        env:
+          REFRESH_REQUEST: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Refresh rankings:') }}
         run: |
-          if [[ "${{ github.event_name }}" == "push" ]]; then
+          if [[ "$REFRESH_REQUEST" == "true" ]]; then
+            python build.py --refresh
+          elif [[ "${{ github.event_name }}" == "push" ]]; then
             python build.py --snapshot
           elif [[ "${{ github.event_name }}" == "schedule" && "${{ github.event.schedule }}" != "0 17 * * 0" ]]; then
             python build.py --brackets-only
