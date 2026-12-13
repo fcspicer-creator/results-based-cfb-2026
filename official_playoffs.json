@@ -360,8 +360,8 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
     "season": 2026,
-    "updated_at": "2026-12-10T23:58:05.358812+00:00",
-    "checked_at": "2026-12-10T23:58:05.358812+00:00"
+    "updated_at": "2026-12-13T05:46:06.838862+00:00",
+    "checked_at": "2026-12-13T05:46:06.838862+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -922,12 +922,12 @@
           "Montana State",
           "Mercer"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Montana State",
+        "final": true,
         "date": "12/11/2026",
         "scores": [
-          null,
-          null
+          45,
+          3
         ],
         "site": {
           "bowl": "",
@@ -947,12 +947,12 @@
           "Stephen F. Austin",
           "Austin Peay"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Stephen F. Austin",
+        "final": true,
         "date": "12/12/2026",
         "scores": [
-          null,
-          null
+          49,
+          25
         ],
         "site": {
           "bowl": "",
@@ -972,12 +972,12 @@
           "Tarleton State",
           "South Dakota"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "South Dakota",
+        "final": true,
         "date": "12/12/2026",
         "scores": [
-          null,
-          null
+          31,
+          38
         ],
         "site": {
           "bowl": "",
@@ -997,12 +997,12 @@
           "Youngstown State",
           "South Dakota State"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "South Dakota State",
+        "final": true,
         "date": "12/12/2026",
         "scores": [
-          null,
-          null
+          23,
+          33
         ],
         "site": {
           "bowl": "",
@@ -1019,8 +1019,8 @@
         "next": 501,
         "next_slot": 0,
         "teams": [
-          null,
-          null
+          "Montana State",
+          "Stephen F. Austin"
         ],
         "winner": null,
         "final": false,
@@ -1028,7 +1028,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Bobcat Stadium (MT)",
+          "city": "Bozeman, MT",
+          "host": "Montana State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401935635"
+        }
       },
       {
         "id": 402,
@@ -1037,8 +1044,8 @@
         "next": 501,
         "next_slot": 1,
         "teams": [
-          null,
-          null
+          "South Dakota",
+          "South Dakota State"
         ],
         "winner": null,
         "final": false,
@@ -1046,7 +1053,14 @@
         "scores": [
           null,
           null
-        ]
+        ],
+        "site": {
+          "bowl": "",
+          "stadium": "Dana J. Dykhouse Stadium",
+          "city": "Brookings, SD",
+          "host": "South Dakota State",
+          "source_url": "https://www.espn.com/college-football/game/_/gameId/401935634"
+        }
       },
       {
         "id": 501,
@@ -1083,7 +1097,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-10T23:58:05.358812+00:00",
-    "checked_at": "2026-12-10T23:58:05.358812+00:00"
+    "updated_at": "2026-12-13T05:46:06.838862+00:00",
+    "checked_at": "2026-12-13T05:46:06.838862+00:00"
   }
 }

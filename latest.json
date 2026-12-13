@@ -3190,8 +3190,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
       "season": 2026,
-      "updated_at": "2026-12-10T23:58:05.358812+00:00",
-      "checked_at": "2026-12-10T23:58:05.358812+00:00",
+      "updated_at": "2026-12-13T05:46:06.838862+00:00",
+      "checked_at": "2026-12-13T05:46:06.838862+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -3954,12 +3954,12 @@
             "Montana State",
             "Mercer"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Montana State",
+          "final": true,
           "date": "12/11/2026",
           "scores": [
-            null,
-            null
+            45,
+            3
           ],
           "site": {
             "bowl": "",
@@ -3979,12 +3979,12 @@
             "Stephen F. Austin",
             "Austin Peay"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "Stephen F. Austin",
+          "final": true,
           "date": "12/12/2026",
           "scores": [
-            null,
-            null
+            49,
+            25
           ],
           "site": {
             "bowl": "",
@@ -4004,12 +4004,12 @@
             "Tarleton State",
             "South Dakota"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "South Dakota",
+          "final": true,
           "date": "12/12/2026",
           "scores": [
-            null,
-            null
+            31,
+            38
           ],
           "site": {
             "bowl": "",
@@ -4029,12 +4029,12 @@
             "Youngstown State",
             "South Dakota State"
           ],
-          "winner": null,
-          "final": false,
+          "winner": "South Dakota State",
+          "final": true,
           "date": "12/12/2026",
           "scores": [
-            null,
-            null
+            23,
+            33
           ],
           "site": {
             "bowl": "",
@@ -4051,8 +4051,8 @@
           "next": 501,
           "next_slot": 0,
           "teams": [
-            null,
-            null
+            "Montana State",
+            "Stephen F. Austin"
           ],
           "winner": null,
           "final": false,
@@ -4060,7 +4060,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Bobcat Stadium (MT)",
+            "city": "Bozeman, MT",
+            "host": "Montana State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401935635"
+          }
         },
         {
           "id": 402,
@@ -4069,8 +4076,8 @@
           "next": 501,
           "next_slot": 1,
           "teams": [
-            null,
-            null
+            "South Dakota",
+            "South Dakota State"
           ],
           "winner": null,
           "final": false,
@@ -4078,7 +4085,14 @@
           "scores": [
             null,
             null
-          ]
+          ],
+          "site": {
+            "bowl": "",
+            "stadium": "Dana J. Dykhouse Stadium",
+            "city": "Brookings, SD",
+            "host": "South Dakota State",
+            "source_url": "https://www.espn.com/college-football/game/_/gameId/401935634"
+          }
         },
         {
           "id": 501,
@@ -4115,8 +4129,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-12-10T23:58:05.358812+00:00",
-      "checked_at": "2026-12-10T23:58:05.358812+00:00",
+      "updated_at": "2026-12-13T05:46:06.838862+00:00",
+      "checked_at": "2026-12-13T05:46:06.838862+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -4419,10 +4433,10 @@
             }
           ],
           "winners": [
-            null,
-            null,
-            null,
-            null
+            "Montana State",
+            "Stephen F. Austin",
+            "South Dakota",
+            "South Dakota State"
           ],
           "next_indices": [
             0,
@@ -4435,19 +4449,29 @@
           "name": "Semifinals",
           "games": [
             [
-              null,
-              null
+              "Montana State",
+              "Stephen F. Austin"
             ],
             [
-              null,
-              null
+              "South Dakota",
+              "South Dakota State"
             ]
           ],
           "sites": [
             {
+              "bowl": "",
+              "stadium": "Bobcat Stadium (MT)",
+              "city": "Bozeman, MT",
+              "host": "Montana State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401935635",
               "date": "12/19/2026"
             },
             {
+              "bowl": "",
+              "stadium": "Dana J. Dykhouse Stadium",
+              "city": "Brookings, SD",
+              "host": "South Dakota State",
+              "source_url": "https://www.espn.com/college-football/game/_/gameId/401935634",
               "date": "12/19/2026"
             }
           ],
@@ -4487,7 +4511,7 @@
         }
       ],
       "champion": null,
-      "completed_games": 16
+      "completed_games": 20
     }
   },
   "bowls": {
@@ -4501,20 +4525,20 @@
           {
             "team": "Prairie View A&M",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
-            "score": null,
+            "score": 51,
             "side": "away"
           },
           {
             "team": "South Carolina State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
-            "score": null,
+            "score": 34,
             "side": "home"
           }
         ],
         "stadium": "Mercedes-Benz Stadium",
         "city": "Atlanta, GA",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874421"
       },
       {
@@ -5693,7 +5717,7 @@
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
       }
     ],
-    "updated_at": "2026-12-10T23:58:08.924321+00:00",
+    "updated_at": "2026-12-13T05:46:09.119634+00:00",
     "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3"
   },
   "team_logos": {
