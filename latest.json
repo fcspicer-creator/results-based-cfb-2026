@@ -3190,8 +3190,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
       "season": 2026,
-      "updated_at": "2026-12-13T05:46:06.838862+00:00",
-      "checked_at": "2026-12-13T05:46:06.838862+00:00",
+      "updated_at": "2026-12-14T05:23:19.369050+00:00",
+      "checked_at": "2026-12-14T05:23:19.369050+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -4129,8 +4129,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-12-13T05:46:06.838862+00:00",
-      "checked_at": "2026-12-13T05:46:06.838862+00:00",
+      "updated_at": "2026-12-14T05:23:19.369050+00:00",
+      "checked_at": "2026-12-14T05:23:19.369050+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -5718,7 +5718,8 @@
       }
     ],
     "updated_at": "2026-12-13T05:46:09.119634+00:00",
-    "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3"
+    "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3",
+    "warning": "Bowl schedule could not be refreshed; last confirmed schedule is shown."
   },
   "team_logos": {
     "Abilene Christian": {
