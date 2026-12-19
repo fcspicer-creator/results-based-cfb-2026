@@ -111,12 +111,12 @@
           "Indiana",
           "BYU"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "BYU",
+        "final": true,
         "date": "12/18/2026",
         "scores": [
-          null,
-          null
+          21,
+          31
         ],
         "site": {
           "bowl": "",
@@ -209,7 +209,7 @@
         "next_slot": 1,
         "teams": [
           "Georgia",
-          null
+          "BYU"
         ],
         "winner": null,
         "final": false,
@@ -360,8 +360,8 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
     "season": 2026,
-    "updated_at": "2026-12-14T06:59:42.027047+00:00",
-    "checked_at": "2026-12-14T06:59:42.027047+00:00"
+    "updated_at": "2026-12-19T18:58:13.686337+00:00",
+    "checked_at": "2026-12-19T18:58:13.686337+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -1097,7 +1097,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-14T06:59:42.027047+00:00",
-    "checked_at": "2026-12-14T06:59:42.027047+00:00"
+    "updated_at": "2026-12-19T18:58:13.686337+00:00",
+    "checked_at": "2026-12-19T18:58:13.686337+00:00"
   }
 }
