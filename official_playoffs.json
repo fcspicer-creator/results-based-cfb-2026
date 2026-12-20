@@ -86,12 +86,12 @@
           "Boise State",
           "Texas"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Texas",
+        "final": true,
         "date": "12/19/2026",
         "scores": [
-          null,
-          null
+          18,
+          44
         ],
         "site": {
           "bowl": "",
@@ -136,12 +136,12 @@
           "Iowa",
           "Tennessee"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Iowa",
+        "final": true,
         "date": "12/19/2026",
         "scores": [
-          null,
-          null
+          25,
+          24
         ],
         "site": {
           "bowl": "",
@@ -161,12 +161,12 @@
           "Texas Tech",
           "Miami"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Miami",
+        "final": true,
         "date": "12/19/2026",
         "scores": [
-          null,
-          null
+          33,
+          35
         ],
         "site": {
           "bowl": "",
@@ -183,7 +183,7 @@
         "next": 301,
         "next_slot": 0,
         "teams": [
-          null,
+          "Texas",
           "Wake Forest"
         ],
         "winner": null,
@@ -233,7 +233,7 @@
         "next": 302,
         "next_slot": 0,
         "teams": [
-          null,
+          "Iowa",
           "Notre Dame"
         ],
         "winner": null,
@@ -259,7 +259,7 @@
         "next_slot": 1,
         "teams": [
           "Utah",
-          null
+          "Miami"
         ],
         "winner": null,
         "final": false,
@@ -360,8 +360,8 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
     "season": 2026,
-    "updated_at": "2026-12-19T18:58:13.686337+00:00",
-    "checked_at": "2026-12-19T18:58:13.686337+00:00"
+    "updated_at": "2026-12-20T18:58:38.851989+00:00",
+    "checked_at": "2026-12-20T18:58:38.851989+00:00"
   },
   "fcs": {
     "mode": "official",
@@ -1022,12 +1022,12 @@
           "Montana State",
           "Stephen F. Austin"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "Montana State",
+        "final": true,
         "date": "12/19/2026",
         "scores": [
-          null,
-          null
+          32,
+          20
         ],
         "site": {
           "bowl": "",
@@ -1047,12 +1047,12 @@
           "South Dakota",
           "South Dakota State"
         ],
-        "winner": null,
-        "final": false,
+        "winner": "South Dakota State",
+        "final": true,
         "date": "12/19/2026",
         "scores": [
-          null,
-          null
+          14,
+          38
         ],
         "site": {
           "bowl": "",
@@ -1069,8 +1069,8 @@
         "next": null,
         "next_slot": 1,
         "teams": [
-          null,
-          null
+          "Montana State",
+          "South Dakota State"
         ],
         "winner": null,
         "final": false,
@@ -1097,7 +1097,7 @@
     },
     "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
     "season": 2026,
-    "updated_at": "2026-12-19T18:58:13.686337+00:00",
-    "checked_at": "2026-12-19T18:58:13.686337+00:00"
+    "updated_at": "2026-12-20T18:58:38.851989+00:00",
+    "checked_at": "2026-12-20T18:58:38.851989+00:00"
   }
 }
