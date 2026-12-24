@@ -1,6 +1,6 @@
 # Results Only CFB Rankings
 
-Results-only rankings for FBS and FCS college football, with separate Top 25 views and combined team evidence. Version 3.1 includes the full 2026 season, through the January 2027 national championships.
+Results-only rankings for FBS and FCS college football, with separate Top 25 views and combined team evidence. Version 4.0 (balanced) includes the full 2026 season, through the January 2027 national championships.
 
 ## Views
 
@@ -12,7 +12,11 @@ Results-only rankings for FBS and FCS college football, with separate Top 25 vie
 
 The existing results-only calculation produces initial FCS strength values and internal FBS comparison strengths. A common log-odds shift is then fitted against completed FCS–FBS game outcomes, accounting for both participating teams' initial strengths. Two balanced smoothing games (one win, one loss) avoid infinite shifts when all cross-subdivision outcomes go one way. The fitted FCS strengths are fixed while all Division I teams' combined résumé scores are calculated using the existing win/loss, margin and venue rules. Neither subdivision receives a conference adjustment. The 2025 input is retained for archival compatibility but has zero influence. This is an in-sample modeling choice, not a validated prediction probability or a proof of ranking accuracy. Cross-subdivision venue imbalance is not separately fitted.
 
-Every Division I win starts with 1 guaranteed point, plus credit for adjusted opponent strength and the existing margin/venue bonuses. Loss-penalty weights are unchanged. No flat FCS-win cap remains. Non-Division I wins earn exactly 0.05 total points with no margin/road bonus and do not increase the unbeaten bonus. Every loss remains negative. Any undefeated Division I team, FBS or FCS, receives 0.11 times wins over FBS opponents squared. Wins over FCS or non-Division I opponents do not increase it. Any loss removes it.
+Every Division I win starts with 1 guaranteed point, plus six times opponent strength raised to 1.5 and the existing capped margin/venue bonuses. A loss costs 2 plus six times (1 − opponent strength) raised to 1.5, with the existing home-loss addition. The nonlinear exponent applies symmetrically to the two variable terms; it does not change the fixed win credit, fixed loss penalty, margin cap or venue terms. No flat FCS-win cap remains. Non-Division I wins earn exactly 0.05 total points with no margin/road bonus; non-Division I losses cost 8 plus the applicable home penalty. Every loss remains negative.
+
+Define P as raw win points minus raw loss penalties; G as games played (including non-DI games); and A as the median game count across active Division I teams from both subdivisions. The net game score is 0.75P + 0.25(P/G)A, with zero adjustment for a team without games. Add the undefeated bonus afterward: 0.5 plus the strength of each defeated FBS opponent, only if the team has no losses. FCS and non-DI wins earn no undefeated bonus. Each score adjustment participates in iterative opponent-quality calculation, including the separate FCS comparison and the combined model. The conference network remains independent. Prior ranking-history columns retain the actual prior weekly report, which may have used an earlier model version.
+
+The approved December 20, 2026 frozen-data test uses a 12-game reference schedule. It reproduces the preview's full 266-team rank/score results; it does not demonstrate predictive accuracy.
 
 The separate FCS-only view retains its own calculation and game ledger, with the same FBS-opponent-only unbeaten-bonus rule. Its opponent strengths and scores can differ from the combined view, as explicitly labeled on the site.
 
