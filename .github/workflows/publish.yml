@@ -55,7 +55,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Validate official bracket behavior
         if: steps.window.outputs.active == 'true'
-        run: python -m unittest test_official_playoffs -v
+        run: python -m unittest test_official_playoffs test_bowls test_balanced_model -v
       - name: Calculate and validate
         if: steps.window.outputs.active == 'true'
         env:
