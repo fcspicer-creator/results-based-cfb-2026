@@ -7,18 +7,18 @@
     "games": 127,
     "fcs_wins": 6,
     "fbs_wins": 121,
-    "log_odds_shift": -2.9076761677137455,
+    "log_odds_shift": -2.91776454808204,
     "smoothing_games": 2,
-    "fitted_fcs_wins": 6.896449190836642
+    "fitted_fcs_wins": 6.897435295703571
   },
   "fcs_team_count": 128,
   "fcs_games_count": 871,
-  "all_d1_games_count": 1655,
+  "all_d1_games_count": 1664,
   "non_d1_games_count": 69,
   "season": 2026,
-  "generated_at": "2026-12-20T20:30:15.392530+00:00",
-  "latest_game": "2026-12-20T01:00:00+00:00",
-  "games_count": 911,
+  "generated_at": "2026-12-24T08:16:56.029949+00:00",
+  "latest_game": "2026-12-24T02:00:00+00:00",
+  "games_count": 920,
   "team_count": 138,
   "postseason_2025_games": 46,
   "week": 17,
@@ -34,19 +34,19 @@
     {
       "parameter": "quality_weight",
       "factor": 1.2,
-      "top25_overlap": 24,
+      "top25_overlap": 25,
       "number_one": "Utah"
     },
     {
       "parameter": "margin_weight",
       "factor": 0.8,
-      "top25_overlap": 24,
+      "top25_overlap": 25,
       "number_one": "Utah"
     },
     {
       "parameter": "margin_weight",
       "factor": 1.2,
-      "top25_overlap": 25,
+      "top25_overlap": 24,
       "number_one": "Utah"
     },
     {
@@ -65,7 +65,7 @@
   "rank_history": {
     "current": {
       "period": "2026-12-20",
-      "generated_at": "2026-12-20T20:30:15.392530+00:00",
+      "generated_at": "2026-12-24T08:16:56.029949+00:00",
       "fbs": {
         "Utah": 1,
         "Georgia": 2,
@@ -74,125 +74,125 @@
         "Wake Forest": 5,
         "Notre Dame": 6,
         "Iowa": 7,
-        "BYU": 8,
-        "Indiana": 9,
-        "Texas Tech": 10,
-        "New Mexico": 11,
+        "New Mexico": 8,
+        "BYU": 9,
+        "Indiana": 10,
+        "Texas Tech": 11,
         "Tennessee": 12,
-        "Alabama": 13,
-        "USC": 14,
-        "UTSA": 15,
-        "UCLA": 16,
-        "Boise State": 17,
-        "Oklahoma": 18,
+        "USC": 13,
+        "Alabama": 14,
+        "UCLA": 15,
+        "UTSA": 16,
+        "Oklahoma": 17,
+        "Boise State": 18,
         "Florida": 19,
         "Oregon": 20,
-        "Ohio State": 21,
-        "Houston": 22,
-        "North Dakota State": 23,
-        "Ole Miss": 24,
-        "Liberty": 25,
-        "Toledo": 26,
+        "Air Force": 21,
+        "Ohio State": 22,
+        "Houston": 23,
+        "North Dakota State": 24,
+        "Ole Miss": 25,
+        "Georgia Southern": 26,
         "Kentucky": 27,
-        "Arizona": 28,
-        "Auburn": 29,
-        "Air Force": 30,
-        "Washington": 31,
-        "Jacksonville State": 32,
+        "Washington": 28,
+        "Arizona": 29,
+        "Auburn": 30,
+        "Liberty": 31,
+        "Toledo": 32,
         "Wisconsin": 33,
-        "Georgia Southern": 34,
-        "LSU": 35,
-        "James Madison": 36,
-        "North Texas": 37,
+        "LSU": 34,
+        "James Madison": 35,
+        "North Texas": 36,
+        "Louisiana": 37,
         "Louisville": 38,
-        "Oklahoma State": 39,
-        "UNLV": 40,
+        "UNLV": 39,
+        "Oklahoma State": 40,
         "Louisiana Tech": 41,
-        "Clemson": 42,
-        "Missouri": 43,
-        "Northwestern": 44,
-        "Louisiana": 45,
-        "Nebraska": 46,
-        "Florida Atlantic": 47,
-        "Western Michigan": 48,
-        "Memphis": 49,
-        "Duke": 50,
-        "South Carolina": 51,
-        "Buffalo": 52,
-        "Stanford": 53,
-        "Ohio": 54,
-        "Penn State": 55,
-        "Texas State": 56,
+        "Jacksonville State": 42,
+        "Clemson": 43,
+        "Missouri": 44,
+        "Northwestern": 45,
+        "Stanford": 46,
+        "Nebraska": 47,
+        "Texas State": 48,
+        "Florida Atlantic": 49,
+        "Memphis": 50,
+        "Duke": 51,
+        "Miami (OH)": 52,
+        "South Carolina": 53,
+        "Penn State": 54,
+        "Buffalo": 55,
+        "Ohio": 56,
         "Michigan": 57,
         "Tulsa": 58,
-        "Miami (OH)": 59,
-        "Oregon State": 60,
-        "SMU": 61,
-        "UConn": 62,
-        "Minnesota": 63,
-        "Virginia": 64,
-        "Baylor": 65,
-        "Army": 66,
+        "UConn": 59,
+        "SMU": 60,
+        "Western Michigan": 61,
+        "Minnesota": 62,
+        "Virginia": 63,
+        "Wyoming": 64,
+        "Army": 65,
+        "Baylor": 66,
         "Illinois": 67,
-        "Wyoming": 68,
+        "Oregon State": 68,
         "Iowa State": 69,
         "Cincinnati": 70,
         "North Carolina": 71,
         "South Florida": 72,
-        "UCF": 73,
-        "East Carolina": 74,
+        "East Carolina": 73,
+        "UCF": 74,
         "Fresno State": 75,
-        "Arizona State": 76,
+        "App State": 76,
         "Mississippi State": 77,
         "South Alabama": 78,
-        "Central Michigan": 79,
-        "Marshall": 80,
-        "Middle Tennessee": 81,
-        "Tulane": 82,
-        "UAB": 83,
-        "Pittsburgh": 84,
+        "Marshall": 79,
+        "Central Michigan": 80,
+        "Arizona State": 81,
+        "UAB": 82,
+        "Pittsburgh": 83,
+        "Tulane": 84,
         "Virginia Tech": 85,
-        "App State": 86,
+        "San Diego State": 86,
         "Colorado": 87,
-        "San Diego State": 88,
-        "Florida State": 89,
+        "Florida State": 88,
+        "Navy": 89,
         "West Virginia": 90,
         "Arkansas": 91,
-        "Navy": 92,
-        "TCU": 93,
+        "TCU": 92,
+        "Nevada": 93,
         "Michigan State": 94,
-        "Nevada": 95,
+        "Middle Tennessee": 95,
         "Texas A&M": 96,
-        "Delaware": 97,
+        "NC State": 97,
         "Vanderbilt": 98,
-        "NC State": 99,
-        "Syracuse": 100,
-        "Boston College": 101,
-        "Utah State": 102,
-        "Kennesaw State": 103,
-        "Massachusetts": 104,
-        "Maryland": 105,
+        "Syracuse": 99,
+        "Boston College": 100,
+        "Utah State": 101,
+        "Delaware": 102,
+        "Massachusetts": 103,
+        "Kennesaw State": 104,
+        "San Jos\u00e9 State": 105,
         "Purdue": 106,
-        "Florida International": 107,
-        "San Jos\u00e9 State": 108,
-        "California": 109,
-        "Kansas": 110,
+        "Maryland": 107,
+        "California": 108,
+        "Georgia State": 109,
+        "Florida International": 110,
         "Eastern Michigan": 111,
-        "Georgia State": 112,
+        "Kansas": 112,
         "Kansas State": 113,
-        "Georgia Tech": 114,
-        "Arkansas State": 115,
-        "Western Kentucky": 116,
-        "Coastal Carolina": 117,
+        "Arkansas State": 114,
+        "Georgia Tech": 115,
+        "Coastal Carolina": 116,
+        "Southern Miss": 117,
         "Hawai'i": 118,
-        "Southern Miss": 119,
+        "Western Kentucky": 119,
         "Colorado State": 120,
-        "Rutgers": 121,
-        "Troy": 122,
-        "Missouri State": 123,
-        "Washington State": 124,
-        "Ball State": 125,
-        "Old Dominion": 126,
+        "Troy": 121,
+        "Rutgers": 122,
+        "Washington State": 123,
+        "Missouri State": 124,
+        "Old Dominion": 125,
+        "Ball State": 126,
         "Bowling Green": 127,
         "Rice": 128,
         "Temple": 129,
@@ -201,9 +201,9 @@
         "Akron": 132,
         "UL Monroe": 133,
         "UTEP": 134,
-        "Sacramento State": 135,
-        "Northern Illinois": 136,
-        "Charlotte": 137,
+        "Northern Illinois": 135,
+        "Charlotte": 136,
+        "Sacramento State": 137,
         "Sam Houston": 138
       },
       "fcs": {
@@ -215,8 +215,8 @@
         "Harvard": 6,
         "Youngstown State": 7,
         "Mercer": 8,
-        "Lehigh": 9,
-        "Lamar": 10,
+        "Lamar": 9,
+        "Lehigh": 10,
         "Butler": 11,
         "Tennessee Tech": 12,
         "Northern Arizona": 13,
@@ -227,22 +227,22 @@
         "Montana": 18,
         "Weber State": 19,
         "St. Thomas": 20,
-        "Princeton": 21,
-        "Campbell": 22,
+        "Campbell": 21,
+        "Princeton": 22,
         "Prairie View A&M": 23,
         "UAlbany": 24,
         "Bryant": 25,
-        "Illinois State": 26,
-        "Yale": 27,
-        "Incarnate Word": 28,
+        "Incarnate Word": 26,
+        "Illinois State": 27,
+        "Yale": 28,
         "Brown": 29,
         "UC Davis": 30,
         "Abilene Christian": 31,
         "Western Carolina": 32,
-        "Dartmouth": 33,
-        "Holy Cross": 34,
+        "Holy Cross": 33,
+        "South Carolina State": 34,
         "Chattanooga": 35,
-        "South Carolina State": 36,
+        "Dartmouth": 36,
         "Alabama A&M": 37,
         "North Alabama": 38,
         "Colgate": 39,
@@ -272,8 +272,8 @@
         "UT Martin": 63,
         "McNeese": 64,
         "Eastern Kentucky": 65,
-        "Merrimack": 66,
-        "Stony Brook": 67,
+        "Stony Brook": 66,
+        "Merrimack": 67,
         "Central Arkansas": 68,
         "Marist": 69,
         "Houston Christian": 70,
@@ -285,10 +285,10 @@
         "Grambling": 76,
         "North Carolina Central": 77,
         "Sacred Heart": 78,
-        "Morgan State": 79,
-        "North Carolina A&T": 80,
-        "Lindenwood": 81,
-        "Elon": 82,
+        "North Carolina A&T": 79,
+        "Elon": 80,
+        "Morgan State": 81,
+        "Lindenwood": 82,
         "Delaware State": 83,
         "New Hampshire": 84,
         "Presbyterian": 85,
@@ -297,8 +297,8 @@
         "Bethune-Cookman": 88,
         "Rhode Island": 89,
         "Robert Morris": 90,
-        "Murray State": 91,
-        "Fordham": 92,
+        "Fordham": 91,
+        "Murray State": 92,
         "Georgetown": 93,
         "Portland State": 94,
         "Long Island University": 95,
@@ -326,8 +326,8 @@
         "Chicago State": 117,
         "Morehead State": 118,
         "Utah Tech": 119,
-        "West Georgia": 120,
-        "Mississippi Valley State": 121,
+        "Mississippi Valley State": 120,
+        "West Georgia": 121,
         "Maine": 122,
         "Mercyhurst": 123,
         "Bucknell": 124,
@@ -704,9 +704,9 @@
         }
       },
       "independent": false,
-      "average_resume": 17.511696170935277,
-      "network_score": 102.75094807418064,
-      "opponent_network_score": 62.662749959442635,
+      "average_resume": 17.4996702022807,
+      "network_score": 102.70405649141803,
+      "opponent_network_score": 62.61401949108149,
       "games": 51,
       "rank": 1
     },
@@ -714,7 +714,7 @@
       "conference": "Big Ten",
       "division": "FBS",
       "teams": 18,
-      "wins": 44,
+      "wins": 45,
       "losses": 12,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
@@ -725,7 +725,7 @@
           "counts_for_network": true
         },
         "Big 12": {
-          "wins": 2,
+          "wins": 3,
           "losses": 2,
           "counts_for_network": true
         },
@@ -796,10 +796,10 @@
         }
       },
       "independent": false,
-      "average_resume": 10.253882751339866,
-      "network_score": 91.63966967247937,
-      "opponent_network_score": 64.5553721607822,
-      "games": 56,
+      "average_resume": 10.607472389812752,
+      "network_score": 92.49724953232905,
+      "opponent_network_score": 65.04101267381431,
+      "games": 57,
       "rank": 2
     },
     {
@@ -807,7 +807,7 @@
       "division": "FBS",
       "teams": 16,
       "wins": 41,
-      "losses": 10,
+      "losses": 11,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
       "head_to_head": {
@@ -833,7 +833,7 @@
         },
         "Big Ten": {
           "wins": 2,
-          "losses": 2,
+          "losses": 3,
           "counts_for_network": true
         },
         "UAC": {
@@ -908,17 +908,17 @@
         }
       },
       "independent": false,
-      "average_resume": 7.921256446048993,
-      "network_score": 90.64399883983643,
-      "opponent_network_score": 61.845724284535905,
-      "games": 51,
+      "average_resume": 7.551431621788266,
+      "network_score": 89.93253791303088,
+      "opponent_network_score": 62.6222509096859,
+      "games": 52,
       "rank": 3
     },
     {
       "conference": "ACC",
       "division": "FBS",
       "teams": 17,
-      "wins": 38,
+      "wins": 39,
       "losses": 19,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
@@ -973,11 +973,6 @@
           "losses": 0,
           "counts_for_network": true
         },
-        "American Athletic": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
         "Mountain West": {
           "wins": 1,
           "losses": 1,
@@ -985,6 +980,16 @@
         },
         "Coastal Athletic": {
           "wins": 3,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "Pac-12": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "American Athletic": {
+          "wins": 1,
           "losses": 0,
           "counts_for_network": true
         },
@@ -1020,18 +1025,18 @@
         }
       },
       "independent": false,
-      "average_resume": 1.698103659858786,
-      "network_score": 84.742518716895,
-      "opponent_network_score": 69.29488779468078,
-      "games": 57,
+      "average_resume": 2.4000428685048556,
+      "network_score": 85.19599794794527,
+      "opponent_network_score": 69.16827373925375,
+      "games": 58,
       "rank": 4
     },
     {
       "conference": "Pac-12",
       "division": "FBS",
       "teams": 8,
-      "wins": 16,
-      "losses": 18,
+      "wins": 17,
+      "losses": 19,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
       "head_to_head": {
@@ -1051,7 +1056,7 @@
           "counts_for_network": true
         },
         "Mid-American": {
-          "wins": 2,
+          "wins": 3,
           "losses": 1,
           "counts_for_network": true
         },
@@ -1080,6 +1085,11 @@
           "losses": 0,
           "counts_for_network": true
         },
+        "ACC": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
         "Sun Belt": {
           "wins": 2,
           "losses": 1,
@@ -1092,10 +1102,10 @@
         }
       },
       "independent": false,
-      "average_resume": -5.697776985700756,
-      "network_score": 63.568288289384455,
-      "opponent_network_score": 67.3075993652306,
-      "games": 34,
+      "average_resume": -5.454129131956609,
+      "network_score": 63.89948080505459,
+      "opponent_network_score": 67.44945196089098,
+      "games": 36,
       "rank": 5
     },
     {
@@ -1103,7 +1113,7 @@
       "division": "FBS",
       "teams": 14,
       "wins": 30,
-      "losses": 27,
+      "losses": 28,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
       "head_to_head": {
@@ -1122,14 +1132,14 @@
           "losses": 5,
           "counts_for_network": true
         },
-        "Big Ten": {
-          "wins": 0,
+        "Mountain West": {
+          "wins": 2,
           "losses": 3,
           "counts_for_network": true
         },
-        "Mountain West": {
-          "wins": 2,
-          "losses": 2,
+        "Big Ten": {
+          "wins": 0,
+          "losses": 3,
           "counts_for_network": true
         },
         "Mid-American": {
@@ -1177,29 +1187,29 @@
           "losses": 0,
           "counts_for_network": true
         },
-        "ACC": {
-          "wins": 0,
+        "Southern": {
+          "wins": 1,
           "losses": 1,
           "counts_for_network": true
         },
-        "Southern": {
-          "wins": 1,
+        "ACC": {
+          "wins": 0,
           "losses": 1,
           "counts_for_network": true
         }
       },
       "independent": false,
-      "average_resume": -5.535246782249465,
-      "network_score": 63.20996857729671,
-      "opponent_network_score": 61.041897299307145,
-      "games": 57,
+      "average_resume": -5.573135036168466,
+      "network_score": 62.5228340881086,
+      "opponent_network_score": 61.230518022181315,
+      "games": 58,
       "rank": 6
     },
     {
       "conference": "Mountain West",
       "division": "FBS",
       "teams": 10,
-      "wins": 19,
+      "wins": 21,
       "losses": 20,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
@@ -1220,23 +1230,23 @@
           "counts_for_network": true
         },
         "Conference USA": {
-          "wins": 4,
+          "wins": 5,
           "losses": 1,
           "counts_for_network": true
         },
-        "Patriot": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
         "American Athletic": {
-          "wins": 2,
+          "wins": 3,
           "losses": 2,
           "counts_for_network": true
         },
         "FBS Independents": {
           "wins": 1,
           "losses": 1,
+          "counts_for_network": true
+        },
+        "Patriot": {
+          "wins": 1,
+          "losses": 0,
           "counts_for_network": true
         },
         "ACC": {
@@ -1281,17 +1291,17 @@
         }
       },
       "independent": false,
-      "average_resume": -5.660403750963197,
-      "network_score": 58.89130578567443,
-      "opponent_network_score": 60.62932146699104,
-      "games": 39,
+      "average_resume": -3.8617132890777186,
+      "network_score": 60.64952898328661,
+      "opponent_network_score": 59.949506006861576,
+      "games": 41,
       "rank": 7
     },
     {
       "conference": "Sun Belt",
       "division": "FBS",
       "teams": 14,
-      "wins": 27,
+      "wins": 30,
       "losses": 30,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
@@ -1307,13 +1317,18 @@
           "counts_for_network": true
         },
         "Conference USA": {
-          "wins": 6,
+          "wins": 8,
           "losses": 3,
           "counts_for_network": true
         },
         "Big 12": {
           "wins": 0,
           "losses": 5,
+          "counts_for_network": true
+        },
+        "Mid-American": {
+          "wins": 2,
+          "losses": 0,
           "counts_for_network": true
         },
         "NEC": {
@@ -1336,9 +1351,9 @@
           "losses": 1,
           "counts_for_network": true
         },
-        "SEC": {
+        "Big Ten": {
           "wins": 0,
-          "losses": 5,
+          "losses": 2,
           "counts_for_network": true
         },
         "American Athletic": {
@@ -1346,14 +1361,9 @@
           "losses": 6,
           "counts_for_network": true
         },
-        "Big Ten": {
+        "SEC": {
           "wins": 0,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "Mid-American": {
-          "wins": 1,
-          "losses": 0,
+          "losses": 5,
           "counts_for_network": true
         },
         "Coastal Athletic": {
@@ -1388,10 +1398,10 @@
         }
       },
       "independent": false,
-      "average_resume": -11.371688386749128,
-      "network_score": 57.95449124194902,
-      "opponent_network_score": 60.86517514517531,
-      "games": 57,
+      "average_resume": -9.565375924160236,
+      "network_score": 59.29217806335024,
+      "opponent_network_score": 59.60191733212859,
+      "games": 60,
       "rank": 8
     },
     {
@@ -1470,9 +1480,9 @@
         }
       },
       "independent": false,
-      "average_resume": -21.833497801490825,
-      "network_score": 53.63779778909483,
-      "opponent_network_score": 41.31968767854956,
+      "average_resume": -22.064266185913368,
+      "network_score": 53.65787584976871,
+      "opponent_network_score": 41.34076964225714,
       "games": 40,
       "rank": 9
     },
@@ -1480,8 +1490,8 @@
       "conference": "Mid-American",
       "division": "FBS",
       "teams": 13,
-      "wins": 21,
-      "losses": 32,
+      "wins": 22,
+      "losses": 34,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
       "head_to_head": {
@@ -1502,22 +1512,12 @@
         },
         "Pac-12": {
           "wins": 1,
-          "losses": 2,
-          "counts_for_network": true
-        },
-        "Coastal Athletic": {
-          "wins": 4,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "Conference USA": {
-          "wins": 1,
-          "losses": 2,
+          "losses": 3,
           "counts_for_network": true
         },
         "Sun Belt": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "counts_for_network": true
         },
         "ACC": {
@@ -1538,6 +1538,16 @@
         "FBS Independents": {
           "wins": 1,
           "losses": 1,
+          "counts_for_network": true
+        },
+        "Conference USA": {
+          "wins": 2,
+          "losses": 2,
+          "counts_for_network": true
+        },
+        "Coastal Athletic": {
+          "wins": 4,
+          "losses": 0,
           "counts_for_network": true
         },
         "Mountain West": {
@@ -1572,24 +1582,76 @@
         }
       },
       "independent": false,
-      "average_resume": -14.053448915069366,
-      "network_score": 49.96898993680805,
-      "opponent_network_score": 60.34517823631024,
-      "games": 53,
+      "average_resume": -14.621234516477319,
+      "network_score": 49.60371461896823,
+      "opponent_network_score": 60.30384728393139,
+      "games": 56,
       "rank": 10
+    },
+    {
+      "conference": "Ivy",
+      "division": "FCS",
+      "teams": 8,
+      "wins": 18,
+      "losses": 8,
+      "non_d1_wins": 0,
+      "non_d1_losses": 0,
+      "head_to_head": {
+        "Coastal Athletic": {
+          "wins": 4,
+          "losses": 4,
+          "counts_for_network": true
+        },
+        "Patriot": {
+          "wins": 8,
+          "losses": 3,
+          "counts_for_network": true
+        },
+        "Big Sky": {
+          "wins": 0,
+          "losses": 1,
+          "counts_for_network": true
+        },
+        "NEC": {
+          "wins": 2,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "FCS Independents": {
+          "wins": 2,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "MEAC": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        },
+        "Pioneer": {
+          "wins": 1,
+          "losses": 0,
+          "counts_for_network": true
+        }
+      },
+      "independent": false,
+      "average_resume": -24.20470109680562,
+      "network_score": 48.585746848998966,
+      "opponent_network_score": 29.246188914306575,
+      "games": 26,
+      "rank": 11
     },
     {
       "conference": "Conference USA",
       "division": "FBS",
       "teams": 10,
       "wins": 16,
-      "losses": 25,
+      "losses": 29,
       "non_d1_wins": 0,
       "non_d1_losses": 0,
       "head_to_head": {
         "Sun Belt": {
           "wins": 3,
-          "losses": 6,
+          "losses": 8,
           "counts_for_network": true
         },
         "OVC": {
@@ -1599,12 +1661,12 @@
         },
         "Mid-American": {
           "wins": 2,
-          "losses": 1,
+          "losses": 2,
           "counts_for_network": true
         },
         "Mountain West": {
           "wins": 1,
-          "losses": 4,
+          "losses": 5,
           "counts_for_network": true
         },
         "UAC": {
@@ -1659,62 +1721,10 @@
         }
       },
       "independent": false,
-      "average_resume": -15.192462997264121,
-      "network_score": 48.56856595777217,
-      "opponent_network_score": 59.474349663029344,
-      "games": 41,
-      "rank": 11
-    },
-    {
-      "conference": "Ivy",
-      "division": "FCS",
-      "teams": 8,
-      "wins": 18,
-      "losses": 8,
-      "non_d1_wins": 0,
-      "non_d1_losses": 0,
-      "head_to_head": {
-        "Coastal Athletic": {
-          "wins": 4,
-          "losses": 4,
-          "counts_for_network": true
-        },
-        "Patriot": {
-          "wins": 8,
-          "losses": 3,
-          "counts_for_network": true
-        },
-        "Big Sky": {
-          "wins": 0,
-          "losses": 1,
-          "counts_for_network": true
-        },
-        "NEC": {
-          "wins": 2,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "FCS Independents": {
-          "wins": 2,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "MEAC": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        },
-        "Pioneer": {
-          "wins": 1,
-          "losses": 0,
-          "counts_for_network": true
-        }
-      },
-      "independent": false,
-      "average_resume": -24.08109079862542,
-      "network_score": 48.55199643735876,
-      "opponent_network_score": 29.209842317155584,
-      "games": 26,
+      "average_resume": -17.680033421238626,
+      "network_score": 45.39352903413539,
+      "opponent_network_score": 59.63324143565253,
+      "games": 45,
       "rank": 12
     },
     {
@@ -1803,9 +1813,9 @@
         }
       },
       "independent": false,
-      "average_resume": -31.01652076084872,
-      "network_score": 41.93368110707966,
-      "opponent_network_score": 46.311475445512016,
+      "average_resume": -31.13166522214559,
+      "network_score": 42.04590474339445,
+      "opponent_network_score": 46.42904306450848,
       "games": 42,
       "rank": 13
     },
@@ -1900,9 +1910,9 @@
         }
       },
       "independent": false,
-      "average_resume": -29.353986164771758,
-      "network_score": 41.24561901203053,
-      "opponent_network_score": 40.80789996263206,
+      "average_resume": -29.704442126642114,
+      "network_score": 41.07209349376184,
+      "opponent_network_score": 40.62569816844993,
       "games": 40,
       "rank": 14
     },
@@ -1992,9 +2002,9 @@
         }
       },
       "independent": false,
-      "average_resume": -35.46167192984038,
-      "network_score": 39.31064211870697,
-      "opponent_network_score": 51.27617422464231,
+      "average_resume": -35.5442769817509,
+      "network_score": 39.25805279723439,
+      "opponent_network_score": 51.22095543709613,
       "games": 40,
       "rank": 15
     },
@@ -2069,9 +2079,9 @@
         }
       },
       "independent": false,
-      "average_resume": -33.319244707887776,
-      "network_score": 35.23445817417887,
-      "opponent_network_score": 49.73338632412224,
+      "average_resume": -33.47484262850328,
+      "network_score": 35.185092266730564,
+      "opponent_network_score": 49.680615871332684,
       "games": 29,
       "rank": 16
     },
@@ -2146,9 +2156,9 @@
         }
       },
       "independent": false,
-      "average_resume": -36.40952410687724,
-      "network_score": 33.9816053286796,
-      "opponent_network_score": 47.46428954343311,
+      "average_resume": -36.44878164316689,
+      "network_score": 34.12846953757395,
+      "opponent_network_score": 47.62062886257873,
       "games": 31,
       "rank": 17
     },
@@ -2233,9 +2243,9 @@
         }
       },
       "independent": false,
-      "average_resume": -33.618916489984194,
-      "network_score": 30.2377910590158,
-      "opponent_network_score": 37.89883759189909,
+      "average_resume": -33.644465579894124,
+      "network_score": 30.27177212267251,
+      "opponent_network_score": 37.934817541653246,
       "games": 34,
       "rank": 18
     },
@@ -2325,9 +2335,9 @@
         }
       },
       "independent": false,
-      "average_resume": -38.04060367393896,
-      "network_score": 28.115030424995602,
-      "opponent_network_score": 43.23963164199543,
+      "average_resume": -38.06282019711443,
+      "network_score": 28.11381808596179,
+      "opponent_network_score": 43.23837080940025,
       "games": 50,
       "rank": 19
     },
@@ -2432,9 +2442,9 @@
         }
       },
       "independent": false,
-      "average_resume": -38.81876962855637,
-      "network_score": 28.097232395145376,
-      "opponent_network_score": 47.99708673173198,
+      "average_resume": -38.841313625428846,
+      "network_score": 27.976136699985794,
+      "opponent_network_score": 47.869617578932406,
       "games": 38,
       "rank": 20
     },
@@ -2514,9 +2524,9 @@
         }
       },
       "independent": false,
-      "average_resume": -34.409810613398484,
-      "network_score": 26.799525631463254,
-      "opponent_network_score": 50.9434876819803,
+      "average_resume": -34.45712336222878,
+      "network_score": 26.809168970353316,
+      "opponent_network_score": 50.95390248798159,
       "games": 25,
       "rank": 21
     },
@@ -2591,9 +2601,9 @@
         }
       },
       "independent": false,
-      "average_resume": -38.25682184633536,
-      "network_score": 11.863218088296378,
-      "opponent_network_score": 38.81227553536009,
+      "average_resume": -38.32771291342802,
+      "network_score": 11.870187789953526,
+      "opponent_network_score": 38.81980281314981,
       "games": 25,
       "rank": 22
     },
@@ -2693,9 +2703,9 @@
         }
       },
       "independent": false,
-      "average_resume": -44.78309473710331,
-      "network_score": 7.792956696693552,
-      "opponent_network_score": 46.48666003179317,
+      "average_resume": -44.840131144526865,
+      "network_score": 7.613947375059372,
+      "opponent_network_score": 46.29712075006287,
       "games": 34,
       "rank": 23
     },
@@ -2750,9 +2760,9 @@
         }
       },
       "independent": true,
-      "average_resume": 23.042020203520416,
+      "average_resume": 23.72753978369404,
       "network_score": null,
-      "opponent_network_score": 72.54193488294369,
+      "opponent_network_score": 72.96369387641911,
       "games": 25,
       "rank": null
     },
@@ -2822,15 +2832,15 @@
         }
       },
       "independent": true,
-      "average_resume": -48.13845588958727,
+      "average_resume": -48.61407565232708,
       "network_score": null,
-      "opponent_network_score": 33.54797718744679,
+      "opponent_network_score": 33.366113104709676,
       "games": 19,
       "rank": null
     }
   ],
   "playoffs": {
-    "as_of": "2026-12-20T20:30:15.392530+00:00",
+    "as_of": "2026-12-24T08:16:56.029949+00:00",
     "rules_season": 2026,
     "fbs": {
       "mode": "official",
@@ -3193,8 +3203,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fbs/2026",
       "season": 2026,
-      "updated_at": "2026-12-20T20:30:32.946250+00:00",
-      "checked_at": "2026-12-20T20:30:32.946250+00:00",
+      "updated_at": "2026-12-24T08:17:13.431588+00:00",
+      "checked_at": "2026-12-24T08:17:13.431588+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -4132,8 +4142,8 @@
       },
       "source_url": "https://www.ncaa.com/brackets/football/fcs/2026",
       "season": 2026,
-      "updated_at": "2026-12-20T20:30:32.946250+00:00",
-      "checked_at": "2026-12-20T20:30:32.946250+00:00",
+      "updated_at": "2026-12-24T08:17:13.431588+00:00",
+      "checked_at": "2026-12-24T08:17:13.431588+00:00",
       "rounds": [
         {
           "name": "First Round",
@@ -4778,20 +4788,20 @@
           {
             "team": "App State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
-            "score": null,
+            "score": 45,
             "side": "away"
           },
           {
             "team": "Middle Tennessee",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
-            "score": null,
+            "score": 10,
             "side": "home"
           }
         ],
         "stadium": "Brooks Stadium (SC)",
         "city": "Conway, SC",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874407"
       },
       {
@@ -4803,20 +4813,20 @@
           {
             "team": "Western Michigan",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
-            "score": null,
+            "score": 17,
             "side": "away"
           },
           {
             "team": "Texas State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-            "score": null,
+            "score": 65,
             "side": "home"
           }
         ],
         "stadium": "Albertsons Stadium",
         "city": "Boise, ID",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874408"
       },
       {
@@ -4828,20 +4838,20 @@
           {
             "team": "Delaware",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-            "score": null,
+            "score": 9,
             "side": "away"
           },
           {
             "team": "Miami (OH)",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
-            "score": null,
+            "score": 28,
             "side": "home"
           }
         ],
         "stadium": "Juan Ram\u00f3n Loubriel Stadium",
         "city": "Bayamon",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874409"
       },
       {
@@ -4853,45 +4863,45 @@
           {
             "team": "Toledo",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-            "score": null,
+            "score": 13,
             "side": "away"
           },
           {
             "team": "Georgia Southern",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-            "score": null,
+            "score": 21,
             "side": "home"
           }
         ],
         "stadium": "Acrisure Bounce House",
         "city": "Orlando, FL",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874410"
       },
       {
         "id": "401874411",
         "name": "Radiance Technologies Independence Bowl",
-        "date": "2026-12-23T01:30Z",
+        "date": "2026-12-23T01:40Z",
         "time_tba": false,
         "teams": [
           {
             "team": "Arizona State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-            "score": null,
+            "score": 23,
             "side": "away"
           },
           {
             "team": "Washington",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-            "score": null,
+            "score": 41,
             "side": "home"
           }
         ],
         "stadium": "Independence Stadium",
         "city": "Shreveport, LA",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874411"
       },
       {
@@ -4903,20 +4913,20 @@
           {
             "team": "Louisiana",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
-            "score": null,
+            "score": 31,
             "side": "away"
           },
           {
             "team": "Jacksonville State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-            "score": null,
+            "score": 25,
             "side": "home"
           }
         ],
         "stadium": "Caesars Superdome",
         "city": "New Orleans, LA",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874412"
       },
       {
@@ -4928,20 +4938,20 @@
           {
             "team": "UTSA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "score": null,
+            "score": 7,
             "side": "away"
           },
           {
             "team": "Air Force",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-            "score": null,
+            "score": 31,
             "side": "home"
           }
         ],
         "stadium": "Amon G. Carter Stadium",
         "city": "Fort Worth, TX",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874413"
       },
       {
@@ -4953,20 +4963,20 @@
           {
             "team": "Stanford",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-            "score": null,
+            "score": 50,
             "side": "away"
           },
           {
             "team": "Oregon State",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-            "score": null,
+            "score": 35,
             "side": "home"
           }
         ],
         "stadium": "Snapdragon Stadium",
         "city": "San Diego, CA",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401915245"
       },
       {
@@ -4978,20 +4988,20 @@
           {
             "team": "Liberty",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-            "score": null,
+            "score": 20,
             "side": "away"
           },
           {
             "team": "New Mexico",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-            "score": null,
+            "score": 34,
             "side": "home"
           }
         ],
         "stadium": "Ford Center At The Star",
         "city": "Frisco, TX",
-        "status": "Scheduled",
-        "final": false,
+        "status": "Final",
+        "final": true,
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874414"
       },
       {
@@ -5720,7 +5730,7 @@
         "source_url": "https://www.espn.com/college-football/game/_/gameId/401874322"
       }
     ],
-    "updated_at": "2026-12-20T20:30:35.911271+00:00",
+    "updated_at": "2026-12-24T08:17:15.842186+00:00",
     "source_url": "https://www.espn.com/college-football/schedule/_/seasontype/3"
   },
   "team_logos": {
@@ -7444,7 +7454,7 @@
       }
     ]
   },
-  "recent_espn_checks": 0,
-  "refresh_mode": "frozen",
+  "recent_espn_checks": 19,
+  "refresh_mode": "live",
   "source_url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv"
 }
