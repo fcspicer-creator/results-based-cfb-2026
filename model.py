@@ -9,6 +9,21 @@ import numpy as np
 import pandas as pd
 
 WIN_CREDIT = 1.0
+QUALITY_EXPONENT = 1.5
+EFFICIENCY_WEIGHT = 0.25
+
+def win_value(opponent_strength, margin, away, opponent_division, quality_weight=6.0, margin_weight=1.0):
+    if opponent_division not in ('fbs','fcs'):
+        return 0.05
+    mb=margin_weight*(1-np.exp(-min(abs(margin),28)/10.0))/(1-np.exp(-2.8))
+    return WIN_CREDIT+quality_weight*opponent_strength**QUALITY_EXPONENT+mb+(0.35 if away else 0)
+
+def loss_value(opponent_strength, home, quality_weight=6.0):
+    return 2.0+quality_weight*(1-opponent_strength)**QUALITY_EXPONENT+(0.30 if home else 0)
+
+def efficiency_adjustment(base, games, reference_games):
+    return EFFICIENCY_WEIGHT*base*(reference_games/games-1) if games else 0.0
+
 
 URL = 'https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_{}.csv'
 
@@ -62,7 +77,7 @@ def conf_postseason_2025(df):
     return scores,counts, len(post)
 
 
-def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, bonus_weight=0.11, conference_weight=0.0, fcs_anchor=None):
+def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, bonus_weight=1.0, conference_weight=0.0, fcs_anchor=None):
     x=completed(df,cutoff)
     x=x.loc[x.home_division.isin(['fbs','fcs']) | x.away_division.isin(['fbs','fcs'])].copy()
     x=x.loc[x.season_type.astype(str).str.lower().isin(['regular','postseason'])].copy()
@@ -99,11 +114,16 @@ def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, 
     if len(fbs_games) and fbs_games.season_type.eq('postseason').any():
         week=max(week,1+int((fbs_games.start_date.max()-fbs_games.start_date.min()).days//7))
     prior_weight=0.0
+    games_played=won+lost
+    played=[int(games_played[ix[t]]) for t in rated_teams if games_played[ix[t]]>0]
+    reference_games=float(np.median(played)) if played else 0.0
+    def adjusted_base(base):
+        return np.array([efficiency_adjustment(float(p),int(g),reference_games) for p,g in zip(base,games_played)])
     q=np.full(n,0.5)
     raw=np.zeros(n)
     # All opponent qualities derive only from this season's played results.
     for _ in range(1000):
-        win_pts=np.zeros(n);loss_pts=np.zeros(n)
+        win_pts=np.zeros(n);loss_pts=np.zeros(n);perfect=np.zeros(n)
         adjusted=q.copy()
         for i,t in enumerate(all_teams):
             if div.get(t)=='fcs' and fcs_anchor is not None:
@@ -112,17 +132,16 @@ def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, 
                 adjusted[i]=0.0
         for wi,li,margin,away,home,hc,ac,hd,ad in games:
             opp=adjusted[li]
-            # Diminishing margin returns; near saturation at 28, no more after 28.
-            margin_bonus=margin_weight*(1-np.exp(-min(margin,28)/10.0))/(1-np.exp(-2.8))
-            victory=(WIN_CREDIT+quality_weight*opp+margin_bonus+(0.35 if away else 0)) if div[all_teams[li]] in ('fbs','fcs') else 0.05
+            victory=win_value(opp,margin,away,div[all_teams[li]],quality_weight,margin_weight)
             win_pts[wi]+=victory
             wquality=adjusted[wi]
-            penalty=2.0+quality_weight*(1-wquality)+(0.30 if home else 0)
+            penalty=loss_value(wquality,home,quality_weight)
             loss_pts[li]+=penalty
+            if lost[wi]==0 and div[all_teams[li]]=='fbs':perfect[wi]+=bonus_weight*(0.5+opp)
         # No loser receives positive points, even for close losses.
         # Only a season with no losses qualifies for the perfect-record bonus.
-        perfect=np.where(lost==0,bonus_weight*d1_wins**2,0.0)
-        raw=win_pts-loss_pts+perfect
+        base=win_pts-loss_pts
+        raw=base+adjusted_base(base)+perfect
         fbs_ix=[ix[t] for t in teams if t in ix]
         values=raw[fbs_ix]
         # Smooth monotone rescaling prevents a single week of outliers from dominating recursion.
@@ -141,26 +160,28 @@ def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, 
     for i,t in enumerate(all_teams):
         if div.get(t)=='fcs' and fcs_anchor is not None:adj[i]=fcs_anchor[t]
         elif div.get(t) not in ('fbs','fcs'):adj[i]=0.0
-    winscore=np.zeros(n);lossscore=np.zeros(n)
+    winscore=np.zeros(n);lossscore=np.zeros(n);bonuses=np.zeros(n)
     best={t:[] for t in rated_teams}
     bad={t:[] for t in rated_teams}
     for wi,li,margin,away,home,_,_,_,_ in games:
         wteam,lteam=all_teams[wi],all_teams[li]
-        mb=(1-np.exp(-min(margin,28)/10))/(1-np.exp(-2.8))
-        val=(WIN_CREDIT+quality_weight*adj[li]+margin_weight*mb+(0.35 if away else 0)) if div[lteam] in ('fbs','fcs') else 0.05
-        penalty=2+quality_weight*(1-adj[wi])+(0.30 if home else 0)
+        val=win_value(adj[li],margin,away,div[lteam],quality_weight,margin_weight)
+        penalty=loss_value(adj[wi],home,quality_weight)
+        if lost[wi]==0 and div[lteam]=='fbs':bonuses[wi]+=bonus_weight*(0.5+adj[li])
         winscore[wi]+=val;lossscore[li]+=penalty
         if wteam in best: best[wteam].append((val,lteam))
         if lteam in bad:bad[lteam].append((penalty,wteam))
-    bonuses=np.where(lost==0,bonus_weight*d1_wins**2,0)
+    base=winscore-lossscore
+    efficiency=adjusted_base(base)
     rows=[]
     for t in rated_teams:
         i=ix[t]
         top=sorted(best[t],reverse=True)[:3]
         worst=sorted(bad[t],reverse=True)[:2]
         rows.append(dict(team=t,conference=conf.get(t,'Unknown'),division=div[t],wins=won[i],losses=lost[i],bonus_eligible_wins=d1_wins[i],opponent_quality=float(adj[i]),
-                         win_points=round(winscore[i],2),loss_penalty=round(lossscore[i],2),
-                         undefeated_bonus=round(bonuses[i],2),score=float(winscore[i]-lossscore[i]+bonuses[i]),
+                         win_points=float(winscore[i]),loss_penalty=float(lossscore[i]),
+                         efficiency_adjustment=float(efficiency[i]),base_points=float(base[i]),
+                         undefeated_bonus=float(bonuses[i]),score=float(base[i]+efficiency[i]+bonuses[i]),
                          best_wins='; '.join(f'{opp} (+{val:.1f})' for val,opp in top),
                          most_damaging_losses='; '.join(f'{opp} (-{val:.1f})' for val,opp in worst)))
     all_rows=pd.DataFrame(rows)
@@ -171,13 +192,14 @@ def _calculate(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, 
     out=standings('fbs')
     out.attrs['fcs_rankings']=standings('fcs')
     out.attrs['all_games_count']=len(games)
+    out.attrs['reference_games']=reference_games
     out.attrs['quality']={t:float(adj[ix[t]]) for t in all_teams}
     out.attrs['individual_quality']={t:float(q[ix[t]]) for t in all_teams}
     out.attrs['conference_context']={}
     return out,cwin,week,prior_weight,len(fbs_games)
 
 
-def model(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, bonus_weight=0.11, conference_weight=0.0):
+def model(df, baseline2025, cutoff, quality_weight=6.0, margin_weight=1.0, bonus_weight=1.0, conference_weight=0.0):
     if conference_weight != 0:raise ValueError('Conference bonuses are disabled to avoid double counting')
     options=dict(quality_weight=quality_weight,margin_weight=margin_weight,bonus_weight=bonus_weight,conference_weight=conference_weight)
     # Retain a separate FCS-only calculation; only wins over FBS opponents grow the unbeaten bonus.
