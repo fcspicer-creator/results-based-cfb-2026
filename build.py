@@ -115,17 +115,14 @@ def calculate(df,old,now):
             pf=int(getattr(g,side+'_points'));pa=int(getattr(g,opp+'_points'));win=pf>pa
             is_fcs=getattr(g,side+'_division')=='fcs'
             q=qualities[other];neutral=bool(g.neutral_site)
-            mb=(1-math.exp(-min(abs(pf-pa),28)/10))/(1-math.exp(-2.8)) if win else 0
-            location=.35 if win and side=='away' and not neutral else (-.30 if not win and side=='home' and not neutral else 0)
-            points=model.WIN_CREDIT+6*q+mb+location if win else -(2+6*(1-q))+location
             opponent_division=getattr(g,opp+'_division')
-            if win and opponent_division not in ('fbs','fcs'):points=.05
+            points=model.win_value(q,abs(pf-pa),side=='away' and not neutral,opponent_division) if win else -model.loss_value(q,side=='home' and not neutral)
             context=6*.06*contexts.get(getattr(g,opp+'_conference'),0) if getattr(g,opp+'_division')=='fbs' else 0
             ledger.append(dict(game_id=int(g.game_id),date=g.start_date.isoformat(),team=t,division=getattr(g,side+'_division'),opponent=other,opponent_division=opponent_division,result='W' if win else 'L',points_for=pf,points_against=pa,site='neutral' if neutral else side,opponent_quality=q,game_points=points,conference_context_points=context,opponent_record='–'.join(map(str,records.get(other,[]))) if other in teams else 'Non-Division I'))
     by={t:sorted([g for g in ledger if g['team']==t],key=lambda g:g['date']) for t in teams}
     for r in pd.concat([pd.DataFrame(out.to_dict('records')),combined_fcs]).itertuples():
         assert tuple(records[r.team])==(r.wins,r.losses)
-        assert abs(sum(g['game_points'] for g in by[r.team])+r.undefeated_bonus-r.score)<1e-8
+        assert abs(sum(g['game_points'] for g in by[r.team])+r.efficiency_adjustment+r.undefeated_bonus-r.score)<1e-8
         assert all((g['game_points']>0)==(g['result']=='W') for g in by[r.team])
     # Poll and predictive fields cannot affect output; source is allowlisted above.
     shuffled=model.model(df.sample(frac=1,random_state=17),prior,cutoff)[0]
@@ -133,7 +130,7 @@ def calculate(df,old,now):
     assert np.allclose(out.score,shuffled.score,atol=1e-8,rtol=0)
     assert list(fcs_out.team)==list(shuffled.attrs['fcs_rankings'].team)
     ranges={t:[int(r)] for t,r in zip(out.team,out['rank'])};checks=[]
-    for key,base in [('quality_weight',6),('margin_weight',1),('bonus_weight',.11)]:
+    for key,base in [('quality_weight',6),('margin_weight',1),('bonus_weight',1.0)]:
         for factor in [.8,1.2]:
             a=model.model(df,prior,cutoff,**{key:base*factor})[0]
             checks.append({'parameter':key,'factor':factor,'top25_overlap':len(set(a.head(25).team)&set(out.head(25).team)),'number_one':a.iloc[0].team})
@@ -145,14 +142,11 @@ def calculate(df,old,now):
         games=[]
         for g in by[r['team']]:
             z=dict(g);q=out.attrs['fcs_evidence_quality'][g['opponent']];win=g['result']=='W'
-            mb=(1-math.exp(-min(abs(g['points_for']-g['points_against']),28)/10))/(1-math.exp(-2.8)) if win else 0
-            loc=.35 if win and g['site']=='away' else (-.30 if not win and g['site']=='home' else 0)
             z['opponent_quality']=q
-            z['game_points']=model.WIN_CREDIT+6*q+mb+loc if win else -(2+6*(1-q))+loc
-            if win and g['opponent_division']=='other':z['game_points']=.05
+            z['game_points']=model.win_value(q,abs(g['points_for']-g['points_against']),g['site']=='away',g['opponent_division']) if win else -model.loss_value(q,g['site']=='home')
             z.pop('conference_context_points',None)
             games.append(z)
-        assert abs(sum(g['game_points'] for g in games)+r['undefeated_bonus']-r['score'])<1e-8
+        assert abs(sum(g['game_points'] for g in games)+r['efficiency_adjustment']+r['undefeated_bonus']-r['score'])<1e-8
         r['games']=games;fcsrows.append(r)
     combined=teamrows+[dict(r,games=by[r['team']]) for r in combined_fcs.to_dict('records')]
     combined=sorted(combined,key=lambda r:(-r['score'],-r['wins'],r['team']))
@@ -161,7 +155,7 @@ def calculate(df,old,now):
         r['combined_rank']=i
         r['fcs_only_rank']=fcs_positions.get(r['team'])
         r['conference_context_points']=sum(g['conference_context_points'] for g in r['games'])
-    return dict(model_version='3.1-one-point-win-credit',all_teams=combined,subdivision_calibration=out.attrs['subdivision_calibration'],fcs_teams=fcsrows,fcs_team_count=len(fcs_out),fcs_games_count=len(fcs_done),all_d1_games_count=len(done),non_d1_games_count=int((~done.home_division.isin(['fbs','fcs'])|~done.away_division.isin(['fbs','fcs'])).sum()),season=SEASON,generated_at=now.isoformat(),latest_game=max(g['date'] for g in ledger),games_count=ng,team_count=len(out),postseason_2025_games=post,week=week,prior_weight=prior_weight,teams=teamrows,conferences=[{'conference':c,'weighted_wins':float(v),'context':contexts[c]} for c,v in sorted(confs.items(),key=lambda z:-z[1])],sensitivity=checks),out,ledger
+    return dict(model_version='4.0-balanced',reference_games=out.attrs['reference_games'],quality_exponent=model.QUALITY_EXPONENT,efficiency_weight=model.EFFICIENCY_WEIGHT,all_teams=combined,subdivision_calibration=out.attrs['subdivision_calibration'],fcs_teams=fcsrows,fcs_team_count=len(fcs_out),fcs_games_count=len(fcs_done),all_d1_games_count=len(done),non_d1_games_count=int((~done.home_division.isin(['fbs','fcs'])|~done.away_division.isin(['fbs','fcs'])).sum()),season=SEASON,generated_at=now.isoformat(),latest_game=max(g['date'] for g in ledger),games_count=ng,team_count=len(out),postseason_2025_games=post,week=week,prior_weight=prior_weight,teams=teamrows,conferences=[{'conference':c,'weighted_wins':float(v),'context':contexts[c]} for c,v in sorted(confs.items(),key=lambda z:-z[1])],sensitivity=checks),out,ledger
 
 def solve_conference_network(nodes, results):
     """Colley-style joint solve: (2I + schedule Laplacian) r = 1 + (W-L)/2.
