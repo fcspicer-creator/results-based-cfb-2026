@@ -1,0 +1,28 @@
+name: Validate approved balanced model
+on:
+  push:
+    branches: [balanced-v4-2026]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest test_official_playoffs test_bowls test_balanced_model -v
+      - name: Build frozen snapshot without deploying
+        run: python build.py --snapshot
+      - name: Verify v4.0 report and page
+        run: |
+          python -c "import json,pathlib;d=json.load(open('site/rankings.json'));assert d['model_version']=='4.0-balanced';assert len(d['all_teams'])==266;assert '__RANKINGS_DATA__' not in pathlib.Path('site/index.html').read_text()"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-balanced-site
+          path: site
